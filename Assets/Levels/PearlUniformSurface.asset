@@ -1,0 +1,6675 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04e453ef7437faf41be8800bddc29a72, type: 3}
+  m_Name: PearlUniformSurface
+  m_EditorClassIdentifier: 
+  levelName: Pearl Uniform Surface
+  sourceBoundsSize: {x: 4, y: 4, z: 4}
+  pearlSpacing: 0.25
+  layerCount: 1
+  pearls:
+  - localPosition: {x: -2, y: -2, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 900000
+  - localPosition: {x: -2, y: -2, z: 2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 900016
+  - localPosition: {x: -2, y: -2, z: 1.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 900015
+  - localPosition: {x: -2, y: -2, z: 1.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 900014
+  - localPosition: {x: -2, y: -2, z: 1.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 900013
+  - localPosition: {x: -2, y: -2, z: 0.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 900011
+  - localPosition: {x: -2, y: -2, z: 0.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 900010
+  - localPosition: {x: -2, y: -2, z: 0.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 900009
+  - localPosition: {x: -2, y: -2, z: 1}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 900012
+  - localPosition: {x: -2, y: -2, z: -0.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 900007
+  - localPosition: {x: -2, y: -2, z: -0.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 900006
+  - localPosition: {x: -2, y: -2, z: -0.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 900005
+  - localPosition: {x: -2, y: -2, z: -1}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 900004
+  - localPosition: {x: -2, y: -2, z: -1.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 900003
+  - localPosition: {x: -2, y: -2, z: -1.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 900002
+  - localPosition: {x: -2, y: -2, z: -1.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 900001
+  - localPosition: {x: -2, y: -2, z: 0}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 900008
+  - localPosition: {x: -2, y: 2, z: 0.5}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 901010
+  - localPosition: {x: -2, y: 2, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 901016
+  - localPosition: {x: -2, y: 2, z: 1.75}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 901015
+  - localPosition: {x: -2, y: 2, z: 1.5}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 901014
+  - localPosition: {x: -2, y: 2, z: 1.25}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 901013
+  - localPosition: {x: -2, y: 2, z: 1}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 901012
+  - localPosition: {x: -2, y: 2, z: 0.75}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 901011
+  - localPosition: {x: -2, y: 2, z: 0.25}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 901009
+  - localPosition: {x: -2, y: 2, z: -1.25}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 901003
+  - localPosition: {x: -2, y: 2, z: -0.25}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 901007
+  - localPosition: {x: -2, y: 2, z: -0.5}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 901006
+  - localPosition: {x: -2, y: 2, z: -0.75}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 901005
+  - localPosition: {x: -2, y: 2, z: -1}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 901004
+  - localPosition: {x: -2, y: 2, z: -1.5}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 901002
+  - localPosition: {x: -2, y: 2, z: -1.75}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 901001
+  - localPosition: {x: -2, y: 2, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 901000
+  - localPosition: {x: -2, y: 2, z: 0}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 901008
+  - localPosition: {x: 2, y: -2, z: 0.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 902009
+  - localPosition: {x: 2, y: -2, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 902016
+  - localPosition: {x: 2, y: -2, z: 1.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 902015
+  - localPosition: {x: 2, y: -2, z: 1.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 902014
+  - localPosition: {x: 2, y: -2, z: 1.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 902013
+  - localPosition: {x: 2, y: -2, z: 0.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 902011
+  - localPosition: {x: 2, y: -2, z: 0.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 902010
+  - localPosition: {x: 2, y: -2, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 902008
+  - localPosition: {x: 2, y: -2, z: 1}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 902012
+  - localPosition: {x: 2, y: -2, z: -0.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 902006
+  - localPosition: {x: 2, y: -2, z: -0.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 902005
+  - localPosition: {x: 2, y: -2, z: -1}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 902004
+  - localPosition: {x: 2, y: -2, z: -0.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 902007
+  - localPosition: {x: 2, y: -2, z: -1.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 902003
+  - localPosition: {x: 2, y: -2, z: -1.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 902002
+  - localPosition: {x: 2, y: -2, z: -1.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 902001
+  - localPosition: {x: 2, y: -2, z: -2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 902000
+  - localPosition: {x: 2, y: 2, z: 1.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 903015
+  - localPosition: {x: 2, y: 2, z: 1.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 903014
+  - localPosition: {x: 2, y: 2, z: 1.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 903013
+  - localPosition: {x: 2, y: 2, z: 1}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 903012
+  - localPosition: {x: 2, y: 2, z: 0.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 903011
+  - localPosition: {x: 2, y: 2, z: 0.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 903010
+  - localPosition: {x: 2, y: 2, z: 0.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 903009
+  - localPosition: {x: 2, y: 2, z: 0}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 903008
+  - localPosition: {x: 2, y: 2, z: 2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 903016
+  - localPosition: {x: 2, y: 2, z: -0.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 903006
+  - localPosition: {x: 2, y: 2, z: -0.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 903005
+  - localPosition: {x: 2, y: 2, z: -1}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 903004
+  - localPosition: {x: 2, y: 2, z: -1.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 903003
+  - localPosition: {x: 2, y: 2, z: -1.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 903002
+  - localPosition: {x: 2, y: 2, z: -1.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 903001
+  - localPosition: {x: 2, y: 2, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 903000
+  - localPosition: {x: 2, y: 2, z: -0.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 903007
+  - localPosition: {x: -2, y: 1.75, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 904015
+  - localPosition: {x: -2, y: 1.5, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 904014
+  - localPosition: {x: -2, y: 1.25, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 904013
+  - localPosition: {x: -2, y: 1, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 904012
+  - localPosition: {x: -2, y: 0.75, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 904011
+  - localPosition: {x: -2, y: 0.5, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 904010
+  - localPosition: {x: -2, y: 0.25, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 904009
+  - localPosition: {x: -2, y: 0, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 904008
+  - localPosition: {x: -2, y: -0.5, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 904006
+  - localPosition: {x: -2, y: -0.75, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 904005
+  - localPosition: {x: -2, y: -1, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 904004
+  - localPosition: {x: -2, y: -1.25, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 904003
+  - localPosition: {x: -2, y: -1.5, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 904002
+  - localPosition: {x: -2, y: -1.75, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 904001
+  - localPosition: {x: -2, y: -0.25, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 904007
+  - localPosition: {x: -2, y: 0.5, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 905010
+  - localPosition: {x: -2, y: 1.75, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 905015
+  - localPosition: {x: -2, y: 1.5, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 905014
+  - localPosition: {x: -2, y: 1.25, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 905013
+  - localPosition: {x: -2, y: 1, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 905012
+  - localPosition: {x: -2, y: 0.75, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 905011
+  - localPosition: {x: -2, y: 0.25, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 905009
+  - localPosition: {x: -2, y: -1.25, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 905003
+  - localPosition: {x: -2, y: -0.25, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 905007
+  - localPosition: {x: -2, y: -0.5, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 905006
+  - localPosition: {x: -2, y: -0.75, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 905005
+  - localPosition: {x: -2, y: -1, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 905004
+  - localPosition: {x: -2, y: 0, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 905008
+  - localPosition: {x: -2, y: -1.5, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 905002
+  - localPosition: {x: -2, y: -1.75, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 905001
+  - localPosition: {x: 2, y: 1.75, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 906015
+  - localPosition: {x: 2, y: 1.5, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 906014
+  - localPosition: {x: 2, y: 1.25, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 906013
+  - localPosition: {x: 2, y: 1, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 906012
+  - localPosition: {x: 2, y: 0.75, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 906011
+  - localPosition: {x: 2, y: 0.5, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 906010
+  - localPosition: {x: 2, y: 0.25, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 906009
+  - localPosition: {x: 2, y: 0, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 906008
+  - localPosition: {x: 2, y: -0.25, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 906007
+  - localPosition: {x: 2, y: -0.5, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 906006
+  - localPosition: {x: 2, y: -0.75, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 906005
+  - localPosition: {x: 2, y: -1, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 906004
+  - localPosition: {x: 2, y: -1.25, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 906003
+  - localPosition: {x: 2, y: -1.5, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 906002
+  - localPosition: {x: 2, y: -1.75, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 906001
+  - localPosition: {x: 2, y: 1.75, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 907015
+  - localPosition: {x: 2, y: 1.5, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 907014
+  - localPosition: {x: 2, y: 1.25, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 907013
+  - localPosition: {x: 2, y: 1, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 907012
+  - localPosition: {x: 2, y: 0.75, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 907011
+  - localPosition: {x: 2, y: 0.5, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 907010
+  - localPosition: {x: 2, y: 0.25, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 907009
+  - localPosition: {x: 2, y: 0, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 907008
+  - localPosition: {x: 2, y: -0.5, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 907006
+  - localPosition: {x: 2, y: -0.75, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 907005
+  - localPosition: {x: 2, y: -1, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 907004
+  - localPosition: {x: 2, y: -1.25, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 907003
+  - localPosition: {x: 2, y: -1.5, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 907002
+  - localPosition: {x: 2, y: -1.75, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 907001
+  - localPosition: {x: 2, y: -0.25, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 907007
+  - localPosition: {x: 1.75, y: -2, z: -2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 908015
+  - localPosition: {x: 1.5, y: -2, z: -2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 908014
+  - localPosition: {x: 1.25, y: -2, z: -2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 908013
+  - localPosition: {x: 1, y: -2, z: -2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 908012
+  - localPosition: {x: 0.75, y: -2, z: -2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 908011
+  - localPosition: {x: 0.5, y: -2, z: -2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 908010
+  - localPosition: {x: 0.25, y: -2, z: -2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 908009
+  - localPosition: {x: 0, y: -2, z: -2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 908008
+  - localPosition: {x: -0.5, y: -2, z: -2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 908006
+  - localPosition: {x: -0.75, y: -2, z: -2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 908005
+  - localPosition: {x: -1, y: -2, z: -2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 908004
+  - localPosition: {x: -1.25, y: -2, z: -2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 908003
+  - localPosition: {x: -1.5, y: -2, z: -2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 908002
+  - localPosition: {x: -1.75, y: -2, z: -2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 908001
+  - localPosition: {x: -0.25, y: -2, z: -2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 908007
+  - localPosition: {x: 1.75, y: -2, z: 2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 909015
+  - localPosition: {x: 1.5, y: -2, z: 2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 909014
+  - localPosition: {x: 1.25, y: -2, z: 2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 909013
+  - localPosition: {x: 1, y: -2, z: 2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 909012
+  - localPosition: {x: 0.75, y: -2, z: 2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 909011
+  - localPosition: {x: 0.5, y: -2, z: 2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 909010
+  - localPosition: {x: 0.25, y: -2, z: 2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 909009
+  - localPosition: {x: 0, y: -2, z: 2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 909008
+  - localPosition: {x: -0.5, y: -2, z: 2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 909006
+  - localPosition: {x: -0.75, y: -2, z: 2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 909005
+  - localPosition: {x: -1, y: -2, z: 2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 909004
+  - localPosition: {x: -1.25, y: -2, z: 2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 909003
+  - localPosition: {x: -1.5, y: -2, z: 2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 909002
+  - localPosition: {x: -1.75, y: -2, z: 2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 909001
+  - localPosition: {x: -0.25, y: -2, z: 2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 909007
+  - localPosition: {x: 0.5, y: 2, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 910010
+  - localPosition: {x: 1.75, y: 2, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 910015
+  - localPosition: {x: 1.5, y: 2, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 910014
+  - localPosition: {x: 1.25, y: 2, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 910013
+  - localPosition: {x: 1, y: 2, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 910012
+  - localPosition: {x: 0.75, y: 2, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 910011
+  - localPosition: {x: 0, y: 2, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 910008
+  - localPosition: {x: 0.25, y: 2, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 910009
+  - localPosition: {x: -0.5, y: 2, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 910006
+  - localPosition: {x: -0.75, y: 2, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 910005
+  - localPosition: {x: -1, y: 2, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 910004
+  - localPosition: {x: -1.25, y: 2, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 910003
+  - localPosition: {x: -1.5, y: 2, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 910002
+  - localPosition: {x: -1.75, y: 2, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 910001
+  - localPosition: {x: -0.25, y: 2, z: -2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 910007
+  - localPosition: {x: 1.25, y: 2, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 911013
+  - localPosition: {x: 1.75, y: 2, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 911015
+  - localPosition: {x: 1.5, y: 2, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 911014
+  - localPosition: {x: 1, y: 2, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 911012
+  - localPosition: {x: 0.75, y: 2, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 911011
+  - localPosition: {x: 0.5, y: 2, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 911010
+  - localPosition: {x: 0.25, y: 2, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 911009
+  - localPosition: {x: -0.25, y: 2, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 911007
+  - localPosition: {x: -0.5, y: 2, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 911006
+  - localPosition: {x: -0.75, y: 2, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 911005
+  - localPosition: {x: -1, y: 2, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 911004
+  - localPosition: {x: -1.25, y: 2, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 911003
+  - localPosition: {x: -1.5, y: 2, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 911002
+  - localPosition: {x: -1.75, y: 2, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 911001
+  - localPosition: {x: 0, y: 2, z: 2}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 911008
+  - localPosition: {x: 1.75, y: 0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000012
+  - localPosition: {x: 1.5, y: 0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000012
+  - localPosition: {x: 1.25, y: 0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000012
+  - localPosition: {x: 1, y: 0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000012
+  - localPosition: {x: 0.75, y: 0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000012
+  - localPosition: {x: 0.5, y: 0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000012
+  - localPosition: {x: 0.25, y: 0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000012
+  - localPosition: {x: 0.375, y: 0, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000009
+  - localPosition: {x: -0.25, y: 0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000012
+  - localPosition: {x: -0.5, y: 0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000012
+  - localPosition: {x: -0.75, y: 0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000012
+  - localPosition: {x: -1, y: 0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000012
+  - localPosition: {x: -1.25, y: 0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000012
+  - localPosition: {x: -1.5, y: 0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000012
+  - localPosition: {x: -1.75, y: 0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000012
+  - localPosition: {x: 0, y: 0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000012
+  - localPosition: {x: 1.125, y: 0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000013
+  - localPosition: {x: -1.375, y: 0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000013
+  - localPosition: {x: -1.75, y: 1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000014
+  - localPosition: {x: 1.625, y: 0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000013
+  - localPosition: {x: 1.375, y: 0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000013
+  - localPosition: {x: 0.875, y: 0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000013
+  - localPosition: {x: 0.625, y: 0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000013
+  - localPosition: {x: 0.375, y: 0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000013
+  - localPosition: {x: 0.125, y: 0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000013
+  - localPosition: {x: -0.125, y: 0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000013
+  - localPosition: {x: -0.375, y: 0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000013
+  - localPosition: {x: -0.625, y: 0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000013
+  - localPosition: {x: -0.875, y: 0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000013
+  - localPosition: {x: -1.125, y: 0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000013
+  - localPosition: {x: -1.625, y: 0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000013
+  - localPosition: {x: -1.375, y: 0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000011
+  - localPosition: {x: 1.375, y: 0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000011
+  - localPosition: {x: 0.25, y: 0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000010
+  - localPosition: {x: 0, y: 0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000010
+  - localPosition: {x: -0.25, y: 0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000010
+  - localPosition: {x: -0.5, y: 0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000010
+  - localPosition: {x: -0.75, y: 0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000010
+  - localPosition: {x: -1, y: 0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000010
+  - localPosition: {x: -1.25, y: 0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000010
+  - localPosition: {x: 0.5, y: 0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000010
+  - localPosition: {x: -1.5, y: 0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000010
+  - localPosition: {x: 1.625, y: 0, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000009
+  - localPosition: {x: 1.375, y: 0, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000009
+  - localPosition: {x: 1.125, y: 0, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000009
+  - localPosition: {x: 0.875, y: 0, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000009
+  - localPosition: {x: 0.625, y: 0, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000009
+  - localPosition: {x: -1.75, y: 0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000010
+  - localPosition: {x: 1.625, y: 0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000011
+  - localPosition: {x: 0.75, y: 0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000010
+  - localPosition: {x: 1.25, y: 0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000010
+  - localPosition: {x: 1.125, y: 0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000011
+  - localPosition: {x: 0.875, y: 0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000011
+  - localPosition: {x: 0.625, y: 0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000011
+  - localPosition: {x: 0.375, y: 0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000011
+  - localPosition: {x: 0.125, y: 0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000011
+  - localPosition: {x: -0.125, y: 0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000011
+  - localPosition: {x: -0.375, y: 0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000011
+  - localPosition: {x: 1, y: 0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000010
+  - localPosition: {x: -0.625, y: 0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000011
+  - localPosition: {x: -1.125, y: 0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000011
+  - localPosition: {x: -1.5, y: 1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000014
+  - localPosition: {x: -1.625, y: 0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000011
+  - localPosition: {x: 1.75, y: 0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000010
+  - localPosition: {x: 1.5, y: 0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000010
+  - localPosition: {x: -0.875, y: 0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000011
+  - localPosition: {x: -1.25, y: 1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000014
+  - localPosition: {x: -0.75, y: 1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000014
+  - localPosition: {x: 1.125, y: 1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000017
+  - localPosition: {x: 0.875, y: 1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000017
+  - localPosition: {x: 0.625, y: 1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000017
+  - localPosition: {x: 0.375, y: 1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000017
+  - localPosition: {x: -0.125, y: 1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000017
+  - localPosition: {x: -0.375, y: 1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000017
+  - localPosition: {x: -0.625, y: 1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000017
+  - localPosition: {x: -0.875, y: 1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000017
+  - localPosition: {x: -1.125, y: 1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000017
+  - localPosition: {x: -1.375, y: 1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000017
+  - localPosition: {x: -1.625, y: 1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000017
+  - localPosition: {x: 1.75, y: 1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000016
+  - localPosition: {x: 1.5, y: 1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000016
+  - localPosition: {x: 1.375, y: 1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000017
+  - localPosition: {x: 1.625, y: 1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000017
+  - localPosition: {x: 1.25, y: 1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000016
+  - localPosition: {x: 1, y: 1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000016
+  - localPosition: {x: 0.75, y: 1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000016
+  - localPosition: {x: 0.5, y: 1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000016
+  - localPosition: {x: -0.625, y: 1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000015
+  - localPosition: {x: -0.875, y: 1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000015
+  - localPosition: {x: -1.125, y: 1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000015
+  - localPosition: {x: -1.375, y: 1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000015
+  - localPosition: {x: -1.625, y: 1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000015
+  - localPosition: {x: 1.75, y: 1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000014
+  - localPosition: {x: -0.375, y: 1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000015
+  - localPosition: {x: 1.5, y: 1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000014
+  - localPosition: {x: 1, y: 1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000014
+  - localPosition: {x: 0.75, y: 1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000014
+  - localPosition: {x: 0.5, y: 1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000014
+  - localPosition: {x: 0.25, y: 1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000014
+  - localPosition: {x: 0, y: 1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000014
+  - localPosition: {x: -0.25, y: 1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000014
+  - localPosition: {x: -0.5, y: 1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000014
+  - localPosition: {x: 1.25, y: 1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000014
+  - localPosition: {x: -1, y: 1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000014
+  - localPosition: {x: -0.125, y: 1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000015
+  - localPosition: {x: 0.375, y: 1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000015
+  - localPosition: {x: 0.25, y: 1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000016
+  - localPosition: {x: 0, y: 1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000016
+  - localPosition: {x: -0.25, y: 1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000016
+  - localPosition: {x: -0.5, y: 1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000016
+  - localPosition: {x: -0.75, y: 1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000016
+  - localPosition: {x: -1, y: 1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000016
+  - localPosition: {x: -1.25, y: 1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000016
+  - localPosition: {x: 0.125, y: 1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000015
+  - localPosition: {x: -1.5, y: 1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000016
+  - localPosition: {x: 1.625, y: 1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000015
+  - localPosition: {x: 1.375, y: 1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000015
+  - localPosition: {x: 1.125, y: 1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000015
+  - localPosition: {x: 0.875, y: 1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000015
+  - localPosition: {x: 0.625, y: 1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000015
+  - localPosition: {x: -1.75, y: 1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000016
+  - localPosition: {x: 0.125, y: 0, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000009
+  - localPosition: {x: 0.125, y: 1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000017
+  - localPosition: {x: -0.375, y: 0, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000009
+  - localPosition: {x: -0.625, y: -1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000003
+  - localPosition: {x: -0.875, y: -1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000003
+  - localPosition: {x: -1.125, y: -1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000003
+  - localPosition: {x: -1.375, y: -1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000003
+  - localPosition: {x: -1.625, y: -1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000003
+  - localPosition: {x: 1.75, y: -1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000002
+  - localPosition: {x: 1.5, y: -1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000002
+  - localPosition: {x: 1.25, y: -1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000002
+  - localPosition: {x: 1, y: -1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000002
+  - localPosition: {x: 0.75, y: -1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000002
+  - localPosition: {x: 0.5, y: -1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000002
+  - localPosition: {x: 0.25, y: -1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000002
+  - localPosition: {x: 0, y: -1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000002
+  - localPosition: {x: -0.375, y: -1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000003
+  - localPosition: {x: -0.125, y: -1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000003
+  - localPosition: {x: 0.125, y: -1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000003
+  - localPosition: {x: 0.375, y: -1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000003
+  - localPosition: {x: 0.25, y: -1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000004
+  - localPosition: {x: 0, y: -1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000004
+  - localPosition: {x: -0.25, y: -1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000004
+  - localPosition: {x: -0.5, y: -1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000004
+  - localPosition: {x: -0.75, y: -1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000004
+  - localPosition: {x: -1, y: -1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000004
+  - localPosition: {x: -1.25, y: -1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000004
+  - localPosition: {x: -0.25, y: -1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000002
+  - localPosition: {x: -1.5, y: -1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000004
+  - localPosition: {x: 1.625, y: -1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000003
+  - localPosition: {x: 1.375, y: -1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000003
+  - localPosition: {x: 1.125, y: -1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000003
+  - localPosition: {x: 0.875, y: -1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000003
+  - localPosition: {x: 0.625, y: -1.333, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000003
+  - localPosition: {x: -1.75, y: -1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000004
+  - localPosition: {x: -0.5, y: -1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000002
+  - localPosition: {x: -0.75, y: -1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000002
+  - localPosition: {x: -1, y: -1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000002
+  - localPosition: {x: 0.5, y: -1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000004
+  - localPosition: {x: -1.625, y: -1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000001
+  - localPosition: {x: -1.125, y: -1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000001
+  - localPosition: {x: -1.25, y: -1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000002
+  - localPosition: {x: -1.5, y: -1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000002
+  - localPosition: {x: -1.75, y: -1.556, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000002
+  - localPosition: {x: 1.625, y: -1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000001
+  - localPosition: {x: 1.375, y: -1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000001
+  - localPosition: {x: -1.375, y: -1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000001
+  - localPosition: {x: 1.125, y: -1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000001
+  - localPosition: {x: 0.625, y: -1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000001
+  - localPosition: {x: 0.375, y: -1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000001
+  - localPosition: {x: 0.125, y: -1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000001
+  - localPosition: {x: -0.125, y: -1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000001
+  - localPosition: {x: -0.375, y: -1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000001
+  - localPosition: {x: -0.625, y: -1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000001
+  - localPosition: {x: -0.875, y: -1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000001
+  - localPosition: {x: 0.875, y: -1.778, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000001
+  - localPosition: {x: 0.75, y: -1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000004
+  - localPosition: {x: 1.25, y: -1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000004
+  - localPosition: {x: -1.25, y: -0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000008
+  - localPosition: {x: -1.5, y: -0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000008
+  - localPosition: {x: -1.75, y: -0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000008
+  - localPosition: {x: 1.625, y: -0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000007
+  - localPosition: {x: 1.375, y: -0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000007
+  - localPosition: {x: -1, y: -0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000008
+  - localPosition: {x: 1.125, y: -0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000007
+  - localPosition: {x: 0.625, y: -0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000007
+  - localPosition: {x: 0.375, y: -0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000007
+  - localPosition: {x: 0.125, y: -0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000007
+  - localPosition: {x: -0.125, y: -0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000007
+  - localPosition: {x: -0.375, y: -0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000007
+  - localPosition: {x: -0.625, y: -0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000007
+  - localPosition: {x: -0.875, y: -0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000007
+  - localPosition: {x: 0.875, y: -0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000007
+  - localPosition: {x: -1.125, y: -0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000007
+  - localPosition: {x: -0.75, y: -0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000008
+  - localPosition: {x: -0.25, y: -0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000008
+  - localPosition: {x: 1, y: -1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000004
+  - localPosition: {x: -0.625, y: 0, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000009
+  - localPosition: {x: -0.875, y: 0, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000009
+  - localPosition: {x: -1.125, y: 0, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000009
+  - localPosition: {x: -1.375, y: 0, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000009
+  - localPosition: {x: -1.625, y: 0, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000009
+  - localPosition: {x: -0.5, y: -0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000008
+  - localPosition: {x: 1.5, y: -0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000008
+  - localPosition: {x: 1.25, y: -0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000008
+  - localPosition: {x: 1, y: -0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000008
+  - localPosition: {x: 0.75, y: -0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000008
+  - localPosition: {x: 0.5, y: -0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000008
+  - localPosition: {x: 0.25, y: -0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000008
+  - localPosition: {x: 0, y: -0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000008
+  - localPosition: {x: 1.75, y: -0.222, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000008
+  - localPosition: {x: -1.375, y: -0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000007
+  - localPosition: {x: -0.125, y: 0, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000009
+  - localPosition: {x: 1.125, y: -0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000005
+  - localPosition: {x: 0.875, y: -0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000005
+  - localPosition: {x: 0.625, y: -0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000005
+  - localPosition: {x: 0.375, y: -0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000005
+  - localPosition: {x: 0.125, y: -0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000005
+  - localPosition: {x: -0.125, y: -0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000005
+  - localPosition: {x: -0.375, y: -0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000005
+  - localPosition: {x: 1.375, y: -0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000005
+  - localPosition: {x: -0.625, y: -0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000005
+  - localPosition: {x: -1.125, y: -0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000005
+  - localPosition: {x: -1.375, y: -0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000005
+  - localPosition: {x: -1.625, y: -0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000005
+  - localPosition: {x: -1.625, y: -0.444, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000007
+  - localPosition: {x: 1.5, y: -1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000004
+  - localPosition: {x: -0.875, y: -0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000005
+  - localPosition: {x: 1.625, y: -0.889, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000005
+  - localPosition: {x: 1.75, y: -1.111, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000004
+  - localPosition: {x: 1.75, y: -0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000006
+  - localPosition: {x: 1.5, y: -0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000006
+  - localPosition: {x: 1.25, y: -0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000006
+  - localPosition: {x: 1, y: -0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000006
+  - localPosition: {x: 0.75, y: -0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000006
+  - localPosition: {x: 0.25, y: -0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000006
+  - localPosition: {x: 0, y: -0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000006
+  - localPosition: {x: 0.5, y: -0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000006
+  - localPosition: {x: -0.5, y: -0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000006
+  - localPosition: {x: -0.75, y: -0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000006
+  - localPosition: {x: -1, y: -0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000006
+  - localPosition: {x: -1.25, y: -0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000006
+  - localPosition: {x: -1.5, y: -0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000006
+  - localPosition: {x: -1.75, y: -0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000006
+  - localPosition: {x: -0.25, y: -0.667, z: 2}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1000006
+  - localPosition: {x: 0.5, y: 0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001012
+  - localPosition: {x: 1.5, y: 0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001012
+  - localPosition: {x: 1.25, y: 0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001012
+  - localPosition: {x: 1, y: 0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001012
+  - localPosition: {x: 0.75, y: 0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001012
+  - localPosition: {x: 0.25, y: 0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001012
+  - localPosition: {x: -1.75, y: 0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001012
+  - localPosition: {x: -0.25, y: 0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001012
+  - localPosition: {x: -0.5, y: 0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001012
+  - localPosition: {x: -0.75, y: 0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001012
+  - localPosition: {x: -1, y: 0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001012
+  - localPosition: {x: -1.25, y: 0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001012
+  - localPosition: {x: -1.5, y: 0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001012
+  - localPosition: {x: 1.75, y: 0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001012
+  - localPosition: {x: 0, y: 0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001012
+  - localPosition: {x: -0.125, y: 0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001013
+  - localPosition: {x: -1.625, y: 0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001013
+  - localPosition: {x: -1.75, y: 1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001014
+  - localPosition: {x: 1.625, y: 0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001013
+  - localPosition: {x: 1.375, y: 0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001013
+  - localPosition: {x: 1.125, y: 0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001013
+  - localPosition: {x: 0.875, y: 0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001013
+  - localPosition: {x: 0.375, y: 0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001013
+  - localPosition: {x: 0.125, y: 0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001013
+  - localPosition: {x: -0.375, y: 0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001013
+  - localPosition: {x: -0.625, y: 0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001013
+  - localPosition: {x: -0.875, y: 0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001013
+  - localPosition: {x: -1.125, y: 0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001013
+  - localPosition: {x: -1.375, y: 0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001013
+  - localPosition: {x: 0.625, y: 0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001013
+  - localPosition: {x: 1.5, y: 0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001010
+  - localPosition: {x: 1.375, y: 0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001011
+  - localPosition: {x: 0, y: 0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001010
+  - localPosition: {x: -0.25, y: 0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001010
+  - localPosition: {x: -0.5, y: 0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001010
+  - localPosition: {x: -0.75, y: 0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001010
+  - localPosition: {x: -1, y: 0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001010
+  - localPosition: {x: -1.25, y: 0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001010
+  - localPosition: {x: -1.5, y: 0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001010
+  - localPosition: {x: 0.25, y: 0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001010
+  - localPosition: {x: -1.75, y: 0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001010
+  - localPosition: {x: 1.625, y: 0, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001009
+  - localPosition: {x: 1.375, y: 0, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001009
+  - localPosition: {x: 1.125, y: 0, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001009
+  - localPosition: {x: 0.875, y: 0, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001009
+  - localPosition: {x: 0.625, y: 0, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001009
+  - localPosition: {x: 0.375, y: 0, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001009
+  - localPosition: {x: 0.5, y: 0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001010
+  - localPosition: {x: 0.75, y: 0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001010
+  - localPosition: {x: 1, y: 0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001010
+  - localPosition: {x: 1.125, y: 0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001011
+  - localPosition: {x: 0.875, y: 0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001011
+  - localPosition: {x: 0.625, y: 0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001011
+  - localPosition: {x: 0.375, y: 0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001011
+  - localPosition: {x: 0.125, y: 0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001011
+  - localPosition: {x: -0.125, y: 0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001011
+  - localPosition: {x: -0.375, y: 0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001011
+  - localPosition: {x: -0.625, y: 0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001011
+  - localPosition: {x: -0.875, y: 0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001011
+  - localPosition: {x: -1.125, y: 0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001011
+  - localPosition: {x: -1.375, y: 0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001011
+  - localPosition: {x: -1.625, y: 0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001011
+  - localPosition: {x: 1.75, y: 0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001010
+  - localPosition: {x: -1.5, y: 1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001014
+  - localPosition: {x: 1.25, y: 0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001010
+  - localPosition: {x: 1.625, y: 0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001011
+  - localPosition: {x: -1.25, y: 1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001014
+  - localPosition: {x: -0.625, y: 1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001015
+  - localPosition: {x: -0.75, y: 1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001014
+  - localPosition: {x: 1.375, y: 1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001017
+  - localPosition: {x: 1.125, y: 1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001017
+  - localPosition: {x: 0.875, y: 1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001017
+  - localPosition: {x: 0.625, y: 1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001017
+  - localPosition: {x: 0.375, y: 1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001017
+  - localPosition: {x: 0.125, y: 1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001017
+  - localPosition: {x: -0.125, y: 1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001017
+  - localPosition: {x: 1.625, y: 1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001017
+  - localPosition: {x: -0.375, y: 1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001017
+  - localPosition: {x: -0.875, y: 1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001017
+  - localPosition: {x: -1.125, y: 1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001017
+  - localPosition: {x: -1.375, y: 1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001017
+  - localPosition: {x: -1.625, y: 1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001017
+  - localPosition: {x: 1.75, y: 1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001016
+  - localPosition: {x: -0.625, y: 1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001017
+  - localPosition: {x: 1.5, y: 1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001016
+  - localPosition: {x: 0.125, y: 0, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001009
+  - localPosition: {x: -1, y: 1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001014
+  - localPosition: {x: 1.25, y: 1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001016
+  - localPosition: {x: 0.75, y: 1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001016
+  - localPosition: {x: -0.875, y: 1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001015
+  - localPosition: {x: -1.125, y: 1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001015
+  - localPosition: {x: -1.375, y: 1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001015
+  - localPosition: {x: -1.625, y: 1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001015
+  - localPosition: {x: 1.75, y: 1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001014
+  - localPosition: {x: -0.375, y: 1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001015
+  - localPosition: {x: 1.5, y: 1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001014
+  - localPosition: {x: 1, y: 1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001014
+  - localPosition: {x: 0.75, y: 1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001014
+  - localPosition: {x: 0.5, y: 1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001014
+  - localPosition: {x: 0.25, y: 1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001014
+  - localPosition: {x: 0, y: 1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001014
+  - localPosition: {x: -0.25, y: 1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001014
+  - localPosition: {x: -0.5, y: 1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001014
+  - localPosition: {x: 1.25, y: 1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001014
+  - localPosition: {x: 1, y: 1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001016
+  - localPosition: {x: -0.125, y: 1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001015
+  - localPosition: {x: 0.375, y: 1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001015
+  - localPosition: {x: 0.5, y: 1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001016
+  - localPosition: {x: 0, y: 1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001016
+  - localPosition: {x: -0.25, y: 1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001016
+  - localPosition: {x: -0.5, y: 1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001016
+  - localPosition: {x: -0.75, y: 1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001016
+  - localPosition: {x: -1, y: 1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001016
+  - localPosition: {x: -1.25, y: 1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001016
+  - localPosition: {x: 0.125, y: 1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001015
+  - localPosition: {x: -1.5, y: 1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001016
+  - localPosition: {x: 1.625, y: 1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001015
+  - localPosition: {x: 1.375, y: 1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001015
+  - localPosition: {x: 1.125, y: 1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001015
+  - localPosition: {x: 0.875, y: 1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001015
+  - localPosition: {x: 0.625, y: 1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001015
+  - localPosition: {x: -1.75, y: 1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001016
+  - localPosition: {x: 0.25, y: 1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001016
+  - localPosition: {x: -0.125, y: 0, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001009
+  - localPosition: {x: -0.625, y: 0, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001009
+  - localPosition: {x: -0.875, y: -1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001003
+  - localPosition: {x: -1.125, y: -1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001003
+  - localPosition: {x: -1.375, y: -1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001003
+  - localPosition: {x: -1.625, y: -1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001003
+  - localPosition: {x: 1.75, y: -1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001002
+  - localPosition: {x: 1.5, y: -1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001002
+  - localPosition: {x: 1.25, y: -1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001002
+  - localPosition: {x: 1, y: -1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001002
+  - localPosition: {x: 0.75, y: -1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001002
+  - localPosition: {x: 0.5, y: -1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001002
+  - localPosition: {x: 0.25, y: -1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001002
+  - localPosition: {x: 0, y: -1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001002
+  - localPosition: {x: -0.25, y: -1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001002
+  - localPosition: {x: -0.625, y: -1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001003
+  - localPosition: {x: -0.375, y: -1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001003
+  - localPosition: {x: -0.125, y: -1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001003
+  - localPosition: {x: 0.125, y: -1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001003
+  - localPosition: {x: 0, y: -1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001004
+  - localPosition: {x: -0.25, y: -1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001004
+  - localPosition: {x: -0.5, y: -1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001004
+  - localPosition: {x: -0.75, y: -1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001004
+  - localPosition: {x: -1, y: -1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001004
+  - localPosition: {x: -1.25, y: -1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001004
+  - localPosition: {x: -1.5, y: -1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001004
+  - localPosition: {x: -0.5, y: -1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001002
+  - localPosition: {x: -1.75, y: -1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001004
+  - localPosition: {x: 1.625, y: -1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001003
+  - localPosition: {x: 1.375, y: -1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001003
+  - localPosition: {x: 1.125, y: -1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001003
+  - localPosition: {x: 0.875, y: -1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001003
+  - localPosition: {x: 0.625, y: -1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001003
+  - localPosition: {x: 0.375, y: -1.333, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001003
+  - localPosition: {x: -1, y: -1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001002
+  - localPosition: {x: -1.25, y: -1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001002
+  - localPosition: {x: -1.5, y: -1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001002
+  - localPosition: {x: -0.375, y: 0, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001009
+  - localPosition: {x: 0.25, y: -1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001004
+  - localPosition: {x: -1.625, y: -1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001001
+  - localPosition: {x: -1.75, y: -1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001002
+  - localPosition: {x: 1.625, y: -1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001001
+  - localPosition: {x: 1.375, y: -1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001001
+  - localPosition: {x: 1.125, y: -1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001001
+  - localPosition: {x: 0.875, y: -1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001001
+  - localPosition: {x: 0.625, y: -1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001001
+  - localPosition: {x: 0.125, y: -1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001001
+  - localPosition: {x: -0.125, y: -1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001001
+  - localPosition: {x: -0.375, y: -1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001001
+  - localPosition: {x: -0.625, y: -1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001001
+  - localPosition: {x: -0.875, y: -1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001001
+  - localPosition: {x: -1.125, y: -1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001001
+  - localPosition: {x: -1.375, y: -1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001001
+  - localPosition: {x: 0.375, y: -1.778, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001001
+  - localPosition: {x: 0.5, y: -1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001004
+  - localPosition: {x: -0.75, y: -1.556, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001002
+  - localPosition: {x: 1, y: -1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001004
+  - localPosition: {x: -1.75, y: -0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001008
+  - localPosition: {x: 1.625, y: -0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001007
+  - localPosition: {x: 1.375, y: -0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001007
+  - localPosition: {x: 1.125, y: -0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001007
+  - localPosition: {x: 0.875, y: -0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001007
+  - localPosition: {x: -1.5, y: -0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001008
+  - localPosition: {x: 0.625, y: -0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001007
+  - localPosition: {x: 0.125, y: -0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001007
+  - localPosition: {x: -0.125, y: -0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001007
+  - localPosition: {x: -0.375, y: -0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001007
+  - localPosition: {x: -0.625, y: -0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001007
+  - localPosition: {x: -0.875, y: -0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001007
+  - localPosition: {x: -1.125, y: -0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001007
+  - localPosition: {x: -1.375, y: -0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001007
+  - localPosition: {x: 0.375, y: -0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001007
+  - localPosition: {x: -1.625, y: -0.444, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001007
+  - localPosition: {x: -1.25, y: -0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001008
+  - localPosition: {x: -0.75, y: -0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001008
+  - localPosition: {x: 0.75, y: -1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001004
+  - localPosition: {x: -1.125, y: 0, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001009
+  - localPosition: {x: -1.375, y: 0, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001009
+  - localPosition: {x: -1.625, y: 0, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001009
+  - localPosition: {x: 1.75, y: -0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001008
+  - localPosition: {x: -1, y: -0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001008
+  - localPosition: {x: 1.5, y: -0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001008
+  - localPosition: {x: 1, y: -0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001008
+  - localPosition: {x: 0.75, y: -0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001008
+  - localPosition: {x: 0.5, y: -0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001008
+  - localPosition: {x: 0.25, y: -0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001008
+  - localPosition: {x: 0, y: -0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001008
+  - localPosition: {x: -0.25, y: -0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001008
+  - localPosition: {x: -0.5, y: -0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001008
+  - localPosition: {x: 1.25, y: -0.222, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001008
+  - localPosition: {x: -0.875, y: 0, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001009
+  - localPosition: {x: -0.625, y: -0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001005
+  - localPosition: {x: 0.875, y: -0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001005
+  - localPosition: {x: 0.375, y: -0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001005
+  - localPosition: {x: 0.125, y: -0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001005
+  - localPosition: {x: -0.125, y: -0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001005
+  - localPosition: {x: -0.375, y: -0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001005
+  - localPosition: {x: -0.875, y: -0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001005
+  - localPosition: {x: -1.125, y: -0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001005
+  - localPosition: {x: -1.375, y: -0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001005
+  - localPosition: {x: -1.625, y: -0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001005
+  - localPosition: {x: 1.75, y: -1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001004
+  - localPosition: {x: 1.5, y: -1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001004
+  - localPosition: {x: 1.25, y: -1.111, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001004
+  - localPosition: {x: 1.125, y: -0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001005
+  - localPosition: {x: 1.375, y: -0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001005
+  - localPosition: {x: 0.625, y: -0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001005
+  - localPosition: {x: 1.75, y: -0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001006
+  - localPosition: {x: 1.5, y: -0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001006
+  - localPosition: {x: 1.25, y: -0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001006
+  - localPosition: {x: 1, y: -0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001006
+  - localPosition: {x: 0.75, y: -0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001006
+  - localPosition: {x: 1.625, y: -0.889, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001005
+  - localPosition: {x: 0.25, y: -0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001006
+  - localPosition: {x: 0, y: -0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001006
+  - localPosition: {x: 0.5, y: -0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001006
+  - localPosition: {x: -0.5, y: -0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001006
+  - localPosition: {x: -0.75, y: -0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001006
+  - localPosition: {x: -1, y: -0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001006
+  - localPosition: {x: -1.25, y: -0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001006
+  - localPosition: {x: -1.5, y: -0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001006
+  - localPosition: {x: -1.75, y: -0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001006
+  - localPosition: {x: -0.25, y: -0.667, z: -2}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1001006
+  - localPosition: {x: 0.5, y: 2, z: 0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002012
+  - localPosition: {x: 1.75, y: 2, z: 0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002012
+  - localPosition: {x: 1.5, y: 2, z: 0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002012
+  - localPosition: {x: 1, y: 2, z: 0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002012
+  - localPosition: {x: 0.75, y: 2, z: 0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002012
+  - localPosition: {x: 0.25, y: 2, z: 0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002012
+  - localPosition: {x: -1, y: 2, z: 1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002014
+  - localPosition: {x: -0.25, y: 2, z: 0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002012
+  - localPosition: {x: -0.5, y: 2, z: 0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002012
+  - localPosition: {x: -0.75, y: 2, z: 0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002012
+  - localPosition: {x: -1, y: 2, z: 0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002012
+  - localPosition: {x: -1.25, y: 2, z: 0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002012
+  - localPosition: {x: -1.5, y: 2, z: 0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002012
+  - localPosition: {x: -1.75, y: 2, z: 0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002012
+  - localPosition: {x: 0, y: 2, z: 0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002012
+  - localPosition: {x: -1.625, y: 2, z: 0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002013
+  - localPosition: {x: -1.25, y: 2, z: 1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002014
+  - localPosition: {x: -1.125, y: 2, z: 0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002013
+  - localPosition: {x: -1.5, y: 2, z: 1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002014
+  - localPosition: {x: -1.75, y: 2, z: 1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002014
+  - localPosition: {x: 1.625, y: 2, z: 0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002013
+  - localPosition: {x: 1.375, y: 2, z: 0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002013
+  - localPosition: {x: -1.375, y: 2, z: 0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002013
+  - localPosition: {x: 1.125, y: 2, z: 0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002013
+  - localPosition: {x: 0.625, y: 2, z: 0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002013
+  - localPosition: {x: 0.375, y: 2, z: 0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002013
+  - localPosition: {x: 0.125, y: 2, z: 0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002013
+  - localPosition: {x: -0.125, y: 2, z: 0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002013
+  - localPosition: {x: -0.375, y: 2, z: 0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002013
+  - localPosition: {x: -0.625, y: 2, z: 0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002013
+  - localPosition: {x: -0.875, y: 2, z: 0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002013
+  - localPosition: {x: 0.875, y: 2, z: 0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002013
+  - localPosition: {x: 1.25, y: 2, z: 0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002010
+  - localPosition: {x: 1.375, y: 2, z: 0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002011
+  - localPosition: {x: 0, y: 2, z: 0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002010
+  - localPosition: {x: -0.25, y: 2, z: 0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002010
+  - localPosition: {x: -0.5, y: 2, z: 0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002010
+  - localPosition: {x: -0.75, y: 2, z: 0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002010
+  - localPosition: {x: -1, y: 2, z: 0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002010
+  - localPosition: {x: -1.25, y: 2, z: 0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002010
+  - localPosition: {x: -1.5, y: 2, z: 0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002010
+  - localPosition: {x: -1.75, y: 2, z: 0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002010
+  - localPosition: {x: 1.625, y: 2, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002009
+  - localPosition: {x: 1.375, y: 2, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002009
+  - localPosition: {x: 1.125, y: 2, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002009
+  - localPosition: {x: 0.875, y: 2, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002009
+  - localPosition: {x: 0.625, y: 2, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002009
+  - localPosition: {x: 0.25, y: 2, z: 0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002010
+  - localPosition: {x: 0.5, y: 2, z: 0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002010
+  - localPosition: {x: 0.75, y: 2, z: 0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002010
+  - localPosition: {x: 1, y: 2, z: 0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002010
+  - localPosition: {x: 1.125, y: 2, z: 0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002011
+  - localPosition: {x: 0.875, y: 2, z: 0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002011
+  - localPosition: {x: 0.625, y: 2, z: 0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002011
+  - localPosition: {x: 0.375, y: 2, z: 0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002011
+  - localPosition: {x: 0.125, y: 2, z: 0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002011
+  - localPosition: {x: -0.125, y: 2, z: 0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002011
+  - localPosition: {x: -0.375, y: 2, z: 0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002011
+  - localPosition: {x: 1.625, y: 2, z: 0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002011
+  - localPosition: {x: -0.625, y: 2, z: 0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002011
+  - localPosition: {x: -1.125, y: 2, z: 0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002011
+  - localPosition: {x: -1.375, y: 2, z: 0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002011
+  - localPosition: {x: -1.625, y: 2, z: 0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002011
+  - localPosition: {x: 1.75, y: 2, z: 0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002010
+  - localPosition: {x: 1.5, y: 2, z: 0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002010
+  - localPosition: {x: -0.875, y: 2, z: 0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002011
+  - localPosition: {x: -0.75, y: 2, z: 1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002014
+  - localPosition: {x: 0.375, y: 2, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002009
+  - localPosition: {x: -0.25, y: 2, z: 1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002014
+  - localPosition: {x: 1.125, y: 2, z: 1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002017
+  - localPosition: {x: 0.875, y: 2, z: 1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002017
+  - localPosition: {x: 0.625, y: 2, z: 1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002017
+  - localPosition: {x: 0.375, y: 2, z: 1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002017
+  - localPosition: {x: 0.125, y: 2, z: 1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002017
+  - localPosition: {x: -0.125, y: 2, z: 1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002017
+  - localPosition: {x: -0.375, y: 2, z: 1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002017
+  - localPosition: {x: -0.625, y: 2, z: 1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002017
+  - localPosition: {x: -0.875, y: 2, z: 1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002017
+  - localPosition: {x: -1.125, y: 2, z: 1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002017
+  - localPosition: {x: -1.375, y: 2, z: 1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002017
+  - localPosition: {x: -1.625, y: 2, z: 1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002017
+  - localPosition: {x: 1.75, y: 2, z: 1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002016
+  - localPosition: {x: 1.375, y: 2, z: 1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002017
+  - localPosition: {x: 1.625, y: 2, z: 1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002017
+  - localPosition: {x: 1.5, y: 2, z: 1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002016
+  - localPosition: {x: 1.25, y: 2, z: 1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002016
+  - localPosition: {x: 1, y: 2, z: 1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002016
+  - localPosition: {x: 0.75, y: 2, z: 1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002016
+  - localPosition: {x: -0.375, y: 2, z: 1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002015
+  - localPosition: {x: -0.625, y: 2, z: 1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002015
+  - localPosition: {x: -0.875, y: 2, z: 1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002015
+  - localPosition: {x: -1.125, y: 2, z: 1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002015
+  - localPosition: {x: -1.375, y: 2, z: 1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002015
+  - localPosition: {x: -1.625, y: 2, z: 1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002015
+  - localPosition: {x: -0.125, y: 2, z: 1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002015
+  - localPosition: {x: 1.5, y: 2, z: 1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002014
+  - localPosition: {x: 1.25, y: 2, z: 1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002014
+  - localPosition: {x: 1, y: 2, z: 1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002014
+  - localPosition: {x: 0.75, y: 2, z: 1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002014
+  - localPosition: {x: 0.5, y: 2, z: 1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002014
+  - localPosition: {x: 0.25, y: 2, z: 1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002014
+  - localPosition: {x: 0, y: 2, z: 1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002014
+  - localPosition: {x: 1.75, y: 2, z: 1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002014
+  - localPosition: {x: -0.5, y: 2, z: 1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002014
+  - localPosition: {x: 0.125, y: 2, z: 1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002015
+  - localPosition: {x: 0.625, y: 2, z: 1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002015
+  - localPosition: {x: 0.5, y: 2, z: 1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002016
+  - localPosition: {x: 0.25, y: 2, z: 1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002016
+  - localPosition: {x: 0, y: 2, z: 1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002016
+  - localPosition: {x: -0.25, y: 2, z: 1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002016
+  - localPosition: {x: -0.5, y: 2, z: 1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002016
+  - localPosition: {x: -0.75, y: 2, z: 1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002016
+  - localPosition: {x: -1, y: 2, z: 1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002016
+  - localPosition: {x: 0.375, y: 2, z: 1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002015
+  - localPosition: {x: -1.25, y: 2, z: 1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002016
+  - localPosition: {x: -1.75, y: 2, z: 1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002016
+  - localPosition: {x: 1.625, y: 2, z: 1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002015
+  - localPosition: {x: 1.375, y: 2, z: 1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002015
+  - localPosition: {x: 1.125, y: 2, z: 1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002015
+  - localPosition: {x: 0.875, y: 2, z: 1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002015
+  - localPosition: {x: -1.5, y: 2, z: 1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002016
+  - localPosition: {x: 0.125, y: 2, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002009
+  - localPosition: {x: 1.25, y: 2, z: 0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002012
+  - localPosition: {x: -0.375, y: 2, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002009
+  - localPosition: {x: -0.625, y: 2, z: -1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002003
+  - localPosition: {x: -0.875, y: 2, z: -1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002003
+  - localPosition: {x: -1.125, y: 2, z: -1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002003
+  - localPosition: {x: -1.375, y: 2, z: -1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002003
+  - localPosition: {x: -1.625, y: 2, z: -1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002003
+  - localPosition: {x: 1.75, y: 2, z: -1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002002
+  - localPosition: {x: 1.5, y: 2, z: -1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002002
+  - localPosition: {x: 1.25, y: 2, z: -1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002002
+  - localPosition: {x: 1, y: 2, z: -1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002002
+  - localPosition: {x: 0.75, y: 2, z: -1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002002
+  - localPosition: {x: 0.5, y: 2, z: -1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002002
+  - localPosition: {x: 0.25, y: 2, z: -1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002002
+  - localPosition: {x: 0, y: 2, z: -1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002002
+  - localPosition: {x: -0.375, y: 2, z: -1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002003
+  - localPosition: {x: -0.125, y: 2, z: -1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002003
+  - localPosition: {x: 0.125, y: 2, z: -1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002003
+  - localPosition: {x: 0.375, y: 2, z: -1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002003
+  - localPosition: {x: 0.25, y: 2, z: -1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002004
+  - localPosition: {x: 0, y: 2, z: -1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002004
+  - localPosition: {x: -0.25, y: 2, z: -1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002004
+  - localPosition: {x: -0.5, y: 2, z: -1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002004
+  - localPosition: {x: -0.75, y: 2, z: -1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002004
+  - localPosition: {x: -1, y: 2, z: -1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002004
+  - localPosition: {x: -1.25, y: 2, z: -1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002004
+  - localPosition: {x: -0.25, y: 2, z: -1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002002
+  - localPosition: {x: -1.5, y: 2, z: -1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002004
+  - localPosition: {x: 1.625, y: 2, z: -1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002003
+  - localPosition: {x: 1.375, y: 2, z: -1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002003
+  - localPosition: {x: 1.125, y: 2, z: -1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002003
+  - localPosition: {x: 0.875, y: 2, z: -1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002003
+  - localPosition: {x: 0.625, y: 2, z: -1.333}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002003
+  - localPosition: {x: -1.75, y: 2, z: -1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002004
+  - localPosition: {x: -0.5, y: 2, z: -1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002002
+  - localPosition: {x: -0.75, y: 2, z: -1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002002
+  - localPosition: {x: -1, y: 2, z: -1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002002
+  - localPosition: {x: 0.5, y: 2, z: -1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002004
+  - localPosition: {x: -1.625, y: 2, z: -1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002001
+  - localPosition: {x: -1.125, y: 2, z: -1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002001
+  - localPosition: {x: -1.25, y: 2, z: -1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002002
+  - localPosition: {x: -1.5, y: 2, z: -1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002002
+  - localPosition: {x: -1.75, y: 2, z: -1.556}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002002
+  - localPosition: {x: 1.625, y: 2, z: -1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002001
+  - localPosition: {x: 1.375, y: 2, z: -1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002001
+  - localPosition: {x: -1.375, y: 2, z: -1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002001
+  - localPosition: {x: 1.125, y: 2, z: -1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002001
+  - localPosition: {x: 0.625, y: 2, z: -1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002001
+  - localPosition: {x: 0.375, y: 2, z: -1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002001
+  - localPosition: {x: 0.125, y: 2, z: -1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002001
+  - localPosition: {x: -0.125, y: 2, z: -1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002001
+  - localPosition: {x: -0.375, y: 2, z: -1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002001
+  - localPosition: {x: -0.625, y: 2, z: -1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002001
+  - localPosition: {x: -0.875, y: 2, z: -1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002001
+  - localPosition: {x: 0.875, y: 2, z: -1.778}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002001
+  - localPosition: {x: 0.75, y: 2, z: -1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002004
+  - localPosition: {x: 1.25, y: 2, z: -1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002004
+  - localPosition: {x: -1.5, y: 2, z: -0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002008
+  - localPosition: {x: -1.75, y: 2, z: -0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002008
+  - localPosition: {x: 1.625, y: 2, z: -0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002007
+  - localPosition: {x: 1.375, y: 2, z: -0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002007
+  - localPosition: {x: 1.125, y: 2, z: -0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002007
+  - localPosition: {x: -1, y: 2, z: -0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002008
+  - localPosition: {x: 0.875, y: 2, z: -0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002007
+  - localPosition: {x: 0.375, y: 2, z: -0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002007
+  - localPosition: {x: 0.125, y: 2, z: -0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002007
+  - localPosition: {x: -0.125, y: 2, z: -0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002007
+  - localPosition: {x: -0.375, y: 2, z: -0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002007
+  - localPosition: {x: -0.625, y: 2, z: -0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002007
+  - localPosition: {x: -0.875, y: 2, z: -0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002007
+  - localPosition: {x: -1.125, y: 2, z: -0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002007
+  - localPosition: {x: 0.625, y: 2, z: -0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002007
+  - localPosition: {x: -1.375, y: 2, z: -0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002007
+  - localPosition: {x: -0.75, y: 2, z: -0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002008
+  - localPosition: {x: -0.25, y: 2, z: -0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002008
+  - localPosition: {x: 1, y: 2, z: -1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002004
+  - localPosition: {x: -0.625, y: 2, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002009
+  - localPosition: {x: -0.875, y: 2, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002009
+  - localPosition: {x: -1.125, y: 2, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002009
+  - localPosition: {x: -1.375, y: 2, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002009
+  - localPosition: {x: -1.625, y: 2, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002009
+  - localPosition: {x: -0.5, y: 2, z: -0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002008
+  - localPosition: {x: 1.5, y: 2, z: -0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002008
+  - localPosition: {x: 1.25, y: 2, z: -0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002008
+  - localPosition: {x: 1, y: 2, z: -0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002008
+  - localPosition: {x: 0.75, y: 2, z: -0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002008
+  - localPosition: {x: 0.5, y: 2, z: -0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002008
+  - localPosition: {x: 0.25, y: 2, z: -0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002008
+  - localPosition: {x: 0, y: 2, z: -0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002008
+  - localPosition: {x: 1.75, y: 2, z: -0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002008
+  - localPosition: {x: -1.625, y: 2, z: -0.444}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002007
+  - localPosition: {x: -1.25, y: 2, z: -0.222}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002008
+  - localPosition: {x: 1.375, y: 2, z: -0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002005
+  - localPosition: {x: 1.125, y: 2, z: -0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002005
+  - localPosition: {x: 0.875, y: 2, z: -0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002005
+  - localPosition: {x: 0.625, y: 2, z: -0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002005
+  - localPosition: {x: 0.375, y: 2, z: -0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002005
+  - localPosition: {x: 0.125, y: 2, z: -0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002005
+  - localPosition: {x: -0.375, y: 2, z: -0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002005
+  - localPosition: {x: 1.625, y: 2, z: -0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002005
+  - localPosition: {x: -0.625, y: 2, z: -0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002005
+  - localPosition: {x: -1.125, y: 2, z: -0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002005
+  - localPosition: {x: -1.375, y: 2, z: -0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002005
+  - localPosition: {x: -1.625, y: 2, z: -0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002005
+  - localPosition: {x: 1.75, y: 2, z: -1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002004
+  - localPosition: {x: -0.875, y: 2, z: -0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002005
+  - localPosition: {x: -0.125, y: 2, z: -0.889}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002005
+  - localPosition: {x: 1.5, y: 2, z: -1.111}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002004
+  - localPosition: {x: 1.5, y: 2, z: -0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002006
+  - localPosition: {x: 1.25, y: 2, z: -0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002006
+  - localPosition: {x: 1, y: 2, z: -0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002006
+  - localPosition: {x: 0.75, y: 2, z: -0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002006
+  - localPosition: {x: 0.5, y: 2, z: -0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002006
+  - localPosition: {x: 0.25, y: 2, z: -0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002006
+  - localPosition: {x: 0, y: 2, z: -0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002006
+  - localPosition: {x: 1.75, y: 2, z: -0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002006
+  - localPosition: {x: -0.5, y: 2, z: -0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002006
+  - localPosition: {x: -0.75, y: 2, z: -0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002006
+  - localPosition: {x: -1, y: 2, z: -0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002006
+  - localPosition: {x: -1.25, y: 2, z: -0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002006
+  - localPosition: {x: -0.125, y: 2, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002009
+  - localPosition: {x: -1.5, y: 2, z: -0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002006
+  - localPosition: {x: -1.75, y: 2, z: -0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002006
+  - localPosition: {x: -0.25, y: 2, z: -0.667}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1002006
+  - localPosition: {x: 1.75, y: -2, z: 0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003012
+  - localPosition: {x: 1.5, y: -2, z: 0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003012
+  - localPosition: {x: 1.25, y: -2, z: 0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003012
+  - localPosition: {x: 1, y: -2, z: 0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003012
+  - localPosition: {x: 0.75, y: -2, z: 0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003012
+  - localPosition: {x: 0.5, y: -2, z: 0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003012
+  - localPosition: {x: 0.25, y: -2, z: 0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003012
+  - localPosition: {x: -0.75, y: -2, z: 0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003012
+  - localPosition: {x: -0.25, y: -2, z: 0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003012
+  - localPosition: {x: -0.5, y: -2, z: 0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003012
+  - localPosition: {x: -1, y: -2, z: 0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003012
+  - localPosition: {x: -1.25, y: -2, z: 0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003012
+  - localPosition: {x: -1.5, y: -2, z: 0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003012
+  - localPosition: {x: -1.75, y: -2, z: 0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003012
+  - localPosition: {x: 0, y: -2, z: 0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003012
+  - localPosition: {x: -1.5, y: -2, z: 1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003014
+  - localPosition: {x: -1.375, y: -2, z: 0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003013
+  - localPosition: {x: -1.75, y: -2, z: 1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003014
+  - localPosition: {x: 1.625, y: -2, z: 0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003013
+  - localPosition: {x: 1.375, y: -2, z: 0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003013
+  - localPosition: {x: 1.125, y: -2, z: 0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003013
+  - localPosition: {x: -1.625, y: -2, z: 0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003013
+  - localPosition: {x: 0.875, y: -2, z: 0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003013
+  - localPosition: {x: 0.375, y: -2, z: 0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003013
+  - localPosition: {x: 0.125, y: -2, z: 0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003013
+  - localPosition: {x: -0.125, y: -2, z: 0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003013
+  - localPosition: {x: -0.375, y: -2, z: 0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003013
+  - localPosition: {x: -0.625, y: -2, z: 0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003013
+  - localPosition: {x: -0.875, y: -2, z: 0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003013
+  - localPosition: {x: -1.125, y: -2, z: 0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003013
+  - localPosition: {x: 0.625, y: -2, z: 0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003013
+  - localPosition: {x: 0.625, y: -2, z: 0}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003009
+  - localPosition: {x: 1.375, y: -2, z: 0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003011
+  - localPosition: {x: 0.25, y: -2, z: 0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003010
+  - localPosition: {x: 0, y: -2, z: 0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003010
+  - localPosition: {x: -0.25, y: -2, z: 0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003010
+  - localPosition: {x: -0.5, y: -2, z: 0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003010
+  - localPosition: {x: -0.75, y: -2, z: 0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003010
+  - localPosition: {x: -1, y: -2, z: 0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003010
+  - localPosition: {x: -1.25, y: -2, z: 0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003010
+  - localPosition: {x: 0.5, y: -2, z: 0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003010
+  - localPosition: {x: -1.5, y: -2, z: 0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003010
+  - localPosition: {x: 1.625, y: -2, z: 0}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003009
+  - localPosition: {x: 1.375, y: -2, z: 0}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003009
+  - localPosition: {x: 1.125, y: -2, z: 0}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003009
+  - localPosition: {x: 0.875, y: -2, z: 0}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003009
+  - localPosition: {x: -1.25, y: -2, z: 1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003014
+  - localPosition: {x: -1.75, y: -2, z: 0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003010
+  - localPosition: {x: 1.625, y: -2, z: 0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003011
+  - localPosition: {x: 0.75, y: -2, z: 0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003010
+  - localPosition: {x: 1.25, y: -2, z: 0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003010
+  - localPosition: {x: 1.125, y: -2, z: 0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003011
+  - localPosition: {x: 0.875, y: -2, z: 0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003011
+  - localPosition: {x: 0.625, y: -2, z: 0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003011
+  - localPosition: {x: 0.375, y: -2, z: 0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003011
+  - localPosition: {x: 0.125, y: -2, z: 0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003011
+  - localPosition: {x: -0.125, y: -2, z: 0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003011
+  - localPosition: {x: -0.375, y: -2, z: 0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003011
+  - localPosition: {x: 1, y: -2, z: 0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003010
+  - localPosition: {x: -0.625, y: -2, z: 0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003011
+  - localPosition: {x: -1.125, y: -2, z: 0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003011
+  - localPosition: {x: -1.375, y: -2, z: 0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003011
+  - localPosition: {x: -1.625, y: -2, z: 0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003011
+  - localPosition: {x: 1.75, y: -2, z: 0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003010
+  - localPosition: {x: 1.5, y: -2, z: 0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003010
+  - localPosition: {x: -0.875, y: -2, z: 0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003011
+  - localPosition: {x: -1, y: -2, z: 1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003014
+  - localPosition: {x: 0.5, y: -2, z: 1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003016
+  - localPosition: {x: -0.5, y: -2, z: 1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003014
+  - localPosition: {x: 1.375, y: -2, z: 1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003017
+  - localPosition: {x: 1.125, y: -2, z: 1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003017
+  - localPosition: {x: 0.875, y: -2, z: 1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003017
+  - localPosition: {x: 0.625, y: -2, z: 1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003017
+  - localPosition: {x: 0.375, y: -2, z: 1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003017
+  - localPosition: {x: 0.125, y: -2, z: 1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003017
+  - localPosition: {x: -0.125, y: -2, z: 1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003017
+  - localPosition: {x: 1.625, y: -2, z: 1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003017
+  - localPosition: {x: -0.375, y: -2, z: 1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003017
+  - localPosition: {x: -0.875, y: -2, z: 1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003017
+  - localPosition: {x: -1.125, y: -2, z: 1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003017
+  - localPosition: {x: -1.375, y: -2, z: 1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003017
+  - localPosition: {x: -1.625, y: -2, z: 1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003017
+  - localPosition: {x: 1.75, y: -2, z: 1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003016
+  - localPosition: {x: -0.625, y: -2, z: 1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003017
+  - localPosition: {x: 1.5, y: -2, z: 1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003016
+  - localPosition: {x: 0.375, y: -2, z: 0}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003009
+  - localPosition: {x: -0.75, y: -2, z: 1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003014
+  - localPosition: {x: 1.25, y: -2, z: 1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003016
+  - localPosition: {x: 0.75, y: -2, z: 1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003016
+  - localPosition: {x: -0.625, y: -2, z: 1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003015
+  - localPosition: {x: -0.875, y: -2, z: 1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003015
+  - localPosition: {x: -1.125, y: -2, z: 1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003015
+  - localPosition: {x: -1.375, y: -2, z: 1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003015
+  - localPosition: {x: -1.625, y: -2, z: 1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003015
+  - localPosition: {x: -0.375, y: -2, z: 1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003015
+  - localPosition: {x: 1.75, y: -2, z: 1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003014
+  - localPosition: {x: 1.25, y: -2, z: 1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003014
+  - localPosition: {x: 1, y: -2, z: 1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003014
+  - localPosition: {x: 0.75, y: -2, z: 1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003014
+  - localPosition: {x: 0.5, y: -2, z: 1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003014
+  - localPosition: {x: 0.25, y: -2, z: 1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003014
+  - localPosition: {x: 0, y: -2, z: 1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003014
+  - localPosition: {x: -0.25, y: -2, z: 1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003014
+  - localPosition: {x: 1.5, y: -2, z: 1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003014
+  - localPosition: {x: 1, y: -2, z: 1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003016
+  - localPosition: {x: -0.125, y: -2, z: 1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003015
+  - localPosition: {x: 0.375, y: -2, z: 1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003015
+  - localPosition: {x: 0.25, y: -2, z: 1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003016
+  - localPosition: {x: 0, y: -2, z: 1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003016
+  - localPosition: {x: -0.25, y: -2, z: 1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003016
+  - localPosition: {x: -0.5, y: -2, z: 1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003016
+  - localPosition: {x: -0.75, y: -2, z: 1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003016
+  - localPosition: {x: -1, y: -2, z: 1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003016
+  - localPosition: {x: -1.25, y: -2, z: 1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003016
+  - localPosition: {x: 0.125, y: -2, z: 1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003015
+  - localPosition: {x: -1.5, y: -2, z: 1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003016
+  - localPosition: {x: 1.625, y: -2, z: 1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003015
+  - localPosition: {x: 1.375, y: -2, z: 1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003015
+  - localPosition: {x: 1.125, y: -2, z: 1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003015
+  - localPosition: {x: 0.875, y: -2, z: 1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003015
+  - localPosition: {x: 0.625, y: -2, z: 1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003015
+  - localPosition: {x: -1.75, y: -2, z: 1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003016
+  - localPosition: {x: 0.125, y: -2, z: 0}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003009
+  - localPosition: {x: -0.125, y: -2, z: 0}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003009
+  - localPosition: {x: -0.375, y: -2, z: 0}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003009
+  - localPosition: {x: -0.625, y: -2, z: -1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003003
+  - localPosition: {x: -0.875, y: -2, z: -1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003003
+  - localPosition: {x: -1.125, y: -2, z: -1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003003
+  - localPosition: {x: -1.375, y: -2, z: -1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003003
+  - localPosition: {x: -1.625, y: -2, z: -1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003003
+  - localPosition: {x: 1.75, y: -2, z: -1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003002
+  - localPosition: {x: 1.5, y: -2, z: -1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003002
+  - localPosition: {x: 1.25, y: -2, z: -1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003002
+  - localPosition: {x: 1, y: -2, z: -1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003002
+  - localPosition: {x: 0.75, y: -2, z: -1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003002
+  - localPosition: {x: 0.5, y: -2, z: -1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003002
+  - localPosition: {x: 0.25, y: -2, z: -1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003002
+  - localPosition: {x: 0, y: -2, z: -1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003002
+  - localPosition: {x: -0.375, y: -2, z: -1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003003
+  - localPosition: {x: -0.125, y: -2, z: -1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003003
+  - localPosition: {x: 0.125, y: -2, z: -1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003003
+  - localPosition: {x: 0.375, y: -2, z: -1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003003
+  - localPosition: {x: 0.25, y: -2, z: -1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003004
+  - localPosition: {x: 0, y: -2, z: -1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003004
+  - localPosition: {x: -0.25, y: -2, z: -1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003004
+  - localPosition: {x: -0.5, y: -2, z: -1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003004
+  - localPosition: {x: -0.75, y: -2, z: -1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003004
+  - localPosition: {x: -1, y: -2, z: -1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003004
+  - localPosition: {x: -1.25, y: -2, z: -1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003004
+  - localPosition: {x: -0.25, y: -2, z: -1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003002
+  - localPosition: {x: -1.5, y: -2, z: -1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003004
+  - localPosition: {x: 1.625, y: -2, z: -1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003003
+  - localPosition: {x: 1.375, y: -2, z: -1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003003
+  - localPosition: {x: 1.125, y: -2, z: -1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003003
+  - localPosition: {x: 0.875, y: -2, z: -1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003003
+  - localPosition: {x: 0.625, y: -2, z: -1.333}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003003
+  - localPosition: {x: -1.75, y: -2, z: -1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003004
+  - localPosition: {x: -0.75, y: -2, z: -1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003002
+  - localPosition: {x: -1, y: -2, z: -1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003002
+  - localPosition: {x: -1.25, y: -2, z: -1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003002
+  - localPosition: {x: 0.5, y: -2, z: -1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003004
+  - localPosition: {x: -1.375, y: -2, z: -1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003001
+  - localPosition: {x: -1.5, y: -2, z: -1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003002
+  - localPosition: {x: -1.75, y: -2, z: -1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003002
+  - localPosition: {x: 1.625, y: -2, z: -1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003001
+  - localPosition: {x: 1.375, y: -2, z: -1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003001
+  - localPosition: {x: 1.125, y: -2, z: -1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003001
+  - localPosition: {x: -1.625, y: -2, z: -1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003001
+  - localPosition: {x: 0.875, y: -2, z: -1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003001
+  - localPosition: {x: 0.375, y: -2, z: -1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003001
+  - localPosition: {x: 0.125, y: -2, z: -1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003001
+  - localPosition: {x: -0.125, y: -2, z: -1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003001
+  - localPosition: {x: -0.375, y: -2, z: -1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003001
+  - localPosition: {x: -0.625, y: -2, z: -1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003001
+  - localPosition: {x: -0.875, y: -2, z: -1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003001
+  - localPosition: {x: -1.125, y: -2, z: -1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003001
+  - localPosition: {x: 0.625, y: -2, z: -1.778}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003001
+  - localPosition: {x: 0.75, y: -2, z: -1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003004
+  - localPosition: {x: -0.5, y: -2, z: -1.556}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003002
+  - localPosition: {x: 1.25, y: -2, z: -1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003004
+  - localPosition: {x: -1.5, y: -2, z: -0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003008
+  - localPosition: {x: -1.75, y: -2, z: -0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003008
+  - localPosition: {x: 1.625, y: -2, z: -0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003007
+  - localPosition: {x: 1.375, y: -2, z: -0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003007
+  - localPosition: {x: 1.125, y: -2, z: -0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003007
+  - localPosition: {x: -1.25, y: -2, z: -0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003008
+  - localPosition: {x: 0.875, y: -2, z: -0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003007
+  - localPosition: {x: 0.375, y: -2, z: -0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003007
+  - localPosition: {x: 0.125, y: -2, z: -0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003007
+  - localPosition: {x: -0.125, y: -2, z: -0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003007
+  - localPosition: {x: -0.375, y: -2, z: -0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003007
+  - localPosition: {x: -0.625, y: -2, z: -0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003007
+  - localPosition: {x: -0.875, y: -2, z: -0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003007
+  - localPosition: {x: -1.125, y: -2, z: -0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003007
+  - localPosition: {x: 0.625, y: -2, z: -0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003007
+  - localPosition: {x: -1.375, y: -2, z: -0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003007
+  - localPosition: {x: -1, y: -2, z: -0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003008
+  - localPosition: {x: -0.5, y: -2, z: -0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003008
+  - localPosition: {x: 1, y: -2, z: -1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003004
+  - localPosition: {x: -0.875, y: -2, z: 0}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003009
+  - localPosition: {x: -1.125, y: -2, z: 0}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003009
+  - localPosition: {x: -1.375, y: -2, z: 0}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003009
+  - localPosition: {x: -1.625, y: -2, z: 0}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003009
+  - localPosition: {x: -0.75, y: -2, z: -0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003008
+  - localPosition: {x: 1.75, y: -2, z: -0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003008
+  - localPosition: {x: 1.25, y: -2, z: -0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003008
+  - localPosition: {x: 1, y: -2, z: -0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003008
+  - localPosition: {x: 0.75, y: -2, z: -0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003008
+  - localPosition: {x: 0.5, y: -2, z: -0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003008
+  - localPosition: {x: 0.25, y: -2, z: -0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003008
+  - localPosition: {x: 0, y: -2, z: -0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003008
+  - localPosition: {x: -0.25, y: -2, z: -0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003008
+  - localPosition: {x: 1.5, y: -2, z: -0.222}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003008
+  - localPosition: {x: -1.625, y: -2, z: -0.444}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003007
+  - localPosition: {x: -0.625, y: -2, z: 0}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003009
+  - localPosition: {x: -0.375, y: -2, z: -0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003005
+  - localPosition: {x: 1.125, y: -2, z: -0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003005
+  - localPosition: {x: 0.625, y: -2, z: -0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003005
+  - localPosition: {x: 0.375, y: -2, z: -0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003005
+  - localPosition: {x: 0.125, y: -2, z: -0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003005
+  - localPosition: {x: -0.125, y: -2, z: -0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003005
+  - localPosition: {x: -0.625, y: -2, z: -0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003005
+  - localPosition: {x: -0.875, y: -2, z: -0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003005
+  - localPosition: {x: -1.125, y: -2, z: -0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003005
+  - localPosition: {x: -1.375, y: -2, z: -0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003005
+  - localPosition: {x: -1.625, y: -2, z: -0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003005
+  - localPosition: {x: 1.75, y: -2, z: -1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003004
+  - localPosition: {x: 1.5, y: -2, z: -1.111}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003004
+  - localPosition: {x: 1.375, y: -2, z: -0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003005
+  - localPosition: {x: 1.625, y: -2, z: -0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003005
+  - localPosition: {x: 0.875, y: -2, z: -0.889}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003005
+  - localPosition: {x: 1.75, y: -2, z: -0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003006
+  - localPosition: {x: 1.5, y: -2, z: -0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003006
+  - localPosition: {x: 1.25, y: -2, z: -0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003006
+  - localPosition: {x: 1, y: -2, z: -0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003006
+  - localPosition: {x: 0.5, y: -2, z: -0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003006
+  - localPosition: {x: 0.25, y: -2, z: -0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003006
+  - localPosition: {x: 0.75, y: -2, z: -0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003006
+  - localPosition: {x: -0.25, y: -2, z: -0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003006
+  - localPosition: {x: -0.5, y: -2, z: -0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003006
+  - localPosition: {x: -0.75, y: -2, z: -0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003006
+  - localPosition: {x: -1, y: -2, z: -0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003006
+  - localPosition: {x: -1.25, y: -2, z: -0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003006
+  - localPosition: {x: -1.5, y: -2, z: -0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003006
+  - localPosition: {x: -1.75, y: -2, z: -0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003006
+  - localPosition: {x: 0, y: -2, z: -0.667}
+    hexColor: '#45E8B8'
+    shellIndex: 0
+    patchId: 1003006
+  - localPosition: {x: 2, y: 0.667, z: 0.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004012
+  - localPosition: {x: 2, y: 0.667, z: 1.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004012
+  - localPosition: {x: 2, y: 0.667, z: 1.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004012
+  - localPosition: {x: 2, y: 0.667, z: 1.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004012
+  - localPosition: {x: 2, y: 0.667, z: 1}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004012
+  - localPosition: {x: 2, y: 0.667, z: 0.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004012
+  - localPosition: {x: 2, y: 0.667, z: 0.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004012
+  - localPosition: {x: 2, y: 1.111, z: -1.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004014
+  - localPosition: {x: 2, y: 0.667, z: -0.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004012
+  - localPosition: {x: 2, y: 0.667, z: -0.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004012
+  - localPosition: {x: 2, y: 0.667, z: -0.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004012
+  - localPosition: {x: 2, y: 0.667, z: -1}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004012
+  - localPosition: {x: 2, y: 0.667, z: -1.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004012
+  - localPosition: {x: 2, y: 0.667, z: -1.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004012
+  - localPosition: {x: 2, y: 0.667, z: -1.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004012
+  - localPosition: {x: 2, y: 0.667, z: 0}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004012
+  - localPosition: {x: 2, y: 1.111, z: -1.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004014
+  - localPosition: {x: 2, y: 0.889, z: -1.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004013
+  - localPosition: {x: 2, y: 1.111, z: -1.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004014
+  - localPosition: {x: 2, y: 0.889, z: 1.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004013
+  - localPosition: {x: 2, y: 0.889, z: 1.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004013
+  - localPosition: {x: 2, y: 0.889, z: 1.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004013
+  - localPosition: {x: 2, y: 0.889, z: -1.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004013
+  - localPosition: {x: 2, y: 0.889, z: 0.875}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004013
+  - localPosition: {x: 2, y: 0.889, z: 0.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004013
+  - localPosition: {x: 2, y: 0.889, z: 0.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004013
+  - localPosition: {x: 2, y: 0.889, z: -0.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004013
+  - localPosition: {x: 2, y: 0.889, z: -0.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004013
+  - localPosition: {x: 2, y: 0.889, z: -0.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004013
+  - localPosition: {x: 2, y: 0.889, z: -0.875}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004013
+  - localPosition: {x: 2, y: 0.889, z: -1.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004013
+  - localPosition: {x: 2, y: 0.889, z: 0.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004013
+  - localPosition: {x: 2, y: 0.222, z: 1.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004010
+  - localPosition: {x: 2, y: 0.444, z: 1.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004011
+  - localPosition: {x: 2, y: 0.222, z: 0}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004010
+  - localPosition: {x: 2, y: 0.222, z: -0.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004010
+  - localPosition: {x: 2, y: 0.222, z: -0.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004010
+  - localPosition: {x: 2, y: 0.222, z: -0.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004010
+  - localPosition: {x: 2, y: 0.222, z: -1}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004010
+  - localPosition: {x: 2, y: 0.222, z: -1.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004010
+  - localPosition: {x: 2, y: 0.222, z: -1.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004010
+  - localPosition: {x: 2, y: 0.222, z: -1.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004010
+  - localPosition: {x: 2, y: 0, z: 1.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004009
+  - localPosition: {x: 2, y: 0, z: 1.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004009
+  - localPosition: {x: 2, y: 0, z: 1.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004009
+  - localPosition: {x: 2, y: 0, z: 0.875}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004009
+  - localPosition: {x: 2, y: 0, z: 0.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004009
+  - localPosition: {x: 2, y: 0.222, z: 0.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004010
+  - localPosition: {x: 2, y: 0.222, z: 0.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004010
+  - localPosition: {x: 2, y: 0.222, z: 0.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004010
+  - localPosition: {x: 2, y: 0.222, z: 1}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004010
+  - localPosition: {x: 2, y: 0.444, z: 1.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004011
+  - localPosition: {x: 2, y: 0.444, z: 0.875}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004011
+  - localPosition: {x: 2, y: 0.444, z: 0.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004011
+  - localPosition: {x: 2, y: 0.444, z: 0.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004011
+  - localPosition: {x: 2, y: 0.444, z: 0.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004011
+  - localPosition: {x: 2, y: 0.444, z: -0.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004011
+  - localPosition: {x: 2, y: 0.444, z: -0.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004011
+  - localPosition: {x: 2, y: 0.444, z: 1.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004011
+  - localPosition: {x: 2, y: 0.444, z: -0.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004011
+  - localPosition: {x: 2, y: 0.444, z: -1.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004011
+  - localPosition: {x: 2, y: 0.444, z: -1.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004011
+  - localPosition: {x: 2, y: 0.444, z: -1.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004011
+  - localPosition: {x: 2, y: 0.222, z: 1.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004010
+  - localPosition: {x: 2, y: 0.222, z: 1.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004010
+  - localPosition: {x: 2, y: 0.444, z: -0.875}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004011
+  - localPosition: {x: 2, y: 1.111, z: -0.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004014
+  - localPosition: {x: 2, y: 1.778, z: 0.875}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004017
+  - localPosition: {x: 2, y: 1.778, z: 0.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004017
+  - localPosition: {x: 2, y: 1.778, z: 0.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004017
+  - localPosition: {x: 2, y: 1.778, z: 0.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004017
+  - localPosition: {x: 2, y: 1.778, z: -0.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004017
+  - localPosition: {x: 2, y: 1.778, z: -0.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004017
+  - localPosition: {x: 2, y: 1.778, z: -0.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004017
+  - localPosition: {x: 2, y: 1.778, z: 1.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004017
+  - localPosition: {x: 2, y: 1.778, z: -0.875}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004017
+  - localPosition: {x: 2, y: 1.778, z: -1.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004017
+  - localPosition: {x: 2, y: 1.778, z: -1.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004017
+  - localPosition: {x: 2, y: 1.556, z: 1.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004016
+  - localPosition: {x: 2, y: 1.556, z: 1.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004016
+  - localPosition: {x: 2, y: 1.556, z: 1.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004016
+  - localPosition: {x: 2, y: 1.778, z: -1.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004017
+  - localPosition: {x: 2, y: 1.556, z: 1}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004016
+  - localPosition: {x: 2, y: 1.778, z: 1.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004017
+  - localPosition: {x: 2, y: 0, z: 0.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004009
+  - localPosition: {x: 2, y: 1.778, z: 1.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004017
+  - localPosition: {x: 2, y: 1.111, z: -1}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004014
+  - localPosition: {x: 2, y: 1.556, z: 0.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004016
+  - localPosition: {x: 2, y: 1.556, z: 0.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004016
+  - localPosition: {x: 2, y: 1.333, z: -0.875}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004015
+  - localPosition: {x: 2, y: 1.333, z: -1.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004015
+  - localPosition: {x: 2, y: 1.333, z: -1.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004015
+  - localPosition: {x: 2, y: 1.333, z: -1.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004015
+  - localPosition: {x: 2, y: 1.111, z: 1.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004014
+  - localPosition: {x: 2, y: 1.333, z: -0.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004015
+  - localPosition: {x: 2, y: 1.111, z: 1.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004014
+  - localPosition: {x: 2, y: 1.111, z: 1}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004014
+  - localPosition: {x: 2, y: 1.111, z: 0.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004014
+  - localPosition: {x: 2, y: 1.111, z: 0.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004014
+  - localPosition: {x: 2, y: 1.111, z: 0.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004014
+  - localPosition: {x: 2, y: 1.111, z: 0}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004014
+  - localPosition: {x: 2, y: 1.111, z: -0.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004014
+  - localPosition: {x: 2, y: 1.111, z: -0.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004014
+  - localPosition: {x: 2, y: 1.111, z: 1.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004014
+  - localPosition: {x: 2, y: 1.556, z: 0.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004016
+  - localPosition: {x: 2, y: 1.333, z: -0.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004015
+  - localPosition: {x: 2, y: 1.333, z: 0.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004015
+  - localPosition: {x: 2, y: 1.556, z: 0}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004016
+  - localPosition: {x: 2, y: 1.556, z: -0.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004016
+  - localPosition: {x: 2, y: 1.556, z: -0.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004016
+  - localPosition: {x: 2, y: 1.556, z: -0.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004016
+  - localPosition: {x: 2, y: 1.556, z: -1}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004016
+  - localPosition: {x: 2, y: 1.556, z: -1.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004016
+  - localPosition: {x: 2, y: 1.556, z: -1.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004016
+  - localPosition: {x: 2, y: 1.333, z: -0.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004015
+  - localPosition: {x: 2, y: 1.556, z: -1.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004016
+  - localPosition: {x: 2, y: 1.333, z: 1.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004015
+  - localPosition: {x: 2, y: 1.333, z: 1.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004015
+  - localPosition: {x: 2, y: 1.333, z: 1.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004015
+  - localPosition: {x: 2, y: 1.333, z: 0.875}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004015
+  - localPosition: {x: 2, y: 1.333, z: 0.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004015
+  - localPosition: {x: 2, y: 1.333, z: 0.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004015
+  - localPosition: {x: 2, y: 0, z: 0.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004009
+  - localPosition: {x: 2, y: -1.111, z: 1}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004004
+  - localPosition: {x: 2, y: 0, z: -0.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004009
+  - localPosition: {x: 2, y: -1.333, z: -0.875}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004003
+  - localPosition: {x: 2, y: -1.333, z: -1.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004003
+  - localPosition: {x: 2, y: -1.333, z: -1.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004003
+  - localPosition: {x: 2, y: -1.333, z: -1.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004003
+  - localPosition: {x: 2, y: -1.556, z: 1.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004002
+  - localPosition: {x: 2, y: -1.556, z: 1.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004002
+  - localPosition: {x: 2, y: -1.556, z: 1.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004002
+  - localPosition: {x: 2, y: -1.556, z: 1}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004002
+  - localPosition: {x: 2, y: -1.556, z: 0.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004002
+  - localPosition: {x: 2, y: -1.556, z: 0.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004002
+  - localPosition: {x: 2, y: -1.556, z: 0.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004002
+  - localPosition: {x: 2, y: -1.556, z: 0}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004002
+  - localPosition: {x: 2, y: -1.556, z: -0.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004002
+  - localPosition: {x: 2, y: -1.333, z: -0.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004003
+  - localPosition: {x: 2, y: -1.333, z: -0.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004003
+  - localPosition: {x: 2, y: -1.333, z: -0.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004003
+  - localPosition: {x: 2, y: -1.333, z: 0.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004003
+  - localPosition: {x: 2, y: -1.111, z: 0}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004004
+  - localPosition: {x: 2, y: -1.111, z: -0.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004004
+  - localPosition: {x: 2, y: -1.111, z: -0.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004004
+  - localPosition: {x: 2, y: -1.111, z: -0.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004004
+  - localPosition: {x: 2, y: -1.111, z: -1}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004004
+  - localPosition: {x: 2, y: -1.111, z: -1.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004004
+  - localPosition: {x: 2, y: -1.111, z: -1.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004004
+  - localPosition: {x: 2, y: 0, z: -0.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004009
+  - localPosition: {x: 2, y: -1.111, z: -1.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004004
+  - localPosition: {x: 2, y: -1.333, z: 1.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004003
+  - localPosition: {x: 2, y: -1.333, z: 1.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004003
+  - localPosition: {x: 2, y: -1.333, z: 1.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004003
+  - localPosition: {x: 2, y: -1.333, z: 0.875}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004003
+  - localPosition: {x: 2, y: -1.333, z: 0.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004003
+  - localPosition: {x: 2, y: -1.333, z: 0.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004003
+  - localPosition: {x: 2, y: -1.556, z: -0.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004002
+  - localPosition: {x: 2, y: -1.556, z: -1}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004002
+  - localPosition: {x: 2, y: -1.556, z: -1.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004002
+  - localPosition: {x: 2, y: -1.111, z: 0.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004004
+  - localPosition: {x: 2, y: -1.778, z: -1.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004001
+  - localPosition: {x: 2, y: -1.556, z: -1.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004002
+  - localPosition: {x: 2, y: -1.556, z: -1.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004002
+  - localPosition: {x: 2, y: -1.778, z: 1.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004001
+  - localPosition: {x: 2, y: -1.778, z: 1.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004001
+  - localPosition: {x: 2, y: -1.778, z: 1.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004001
+  - localPosition: {x: 2, y: -1.778, z: -1.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004001
+  - localPosition: {x: 2, y: -1.778, z: 0.875}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004001
+  - localPosition: {x: 2, y: -1.778, z: 0.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004001
+  - localPosition: {x: 2, y: -1.778, z: 0.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004001
+  - localPosition: {x: 2, y: -1.778, z: -0.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004001
+  - localPosition: {x: 2, y: -1.778, z: -0.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004001
+  - localPosition: {x: 2, y: -1.778, z: -0.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004001
+  - localPosition: {x: 2, y: -1.778, z: -0.875}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004001
+  - localPosition: {x: 2, y: -1.778, z: -1.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004001
+  - localPosition: {x: 2, y: -1.778, z: 0.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004001
+  - localPosition: {x: 2, y: -1.111, z: 0.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004004
+  - localPosition: {x: 2, y: -1.556, z: -0.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004002
+  - localPosition: {x: 2, y: -1.111, z: 1.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004004
+  - localPosition: {x: 2, y: -0.222, z: -1.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004008
+  - localPosition: {x: 2, y: -0.222, z: -1.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004008
+  - localPosition: {x: 2, y: -0.444, z: 1.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004007
+  - localPosition: {x: 2, y: -0.444, z: 1.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004007
+  - localPosition: {x: 2, y: -0.444, z: 1.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004007
+  - localPosition: {x: 2, y: -0.444, z: 0.875}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004007
+  - localPosition: {x: 2, y: -0.444, z: 0.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004007
+  - localPosition: {x: 2, y: -0.444, z: 0.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004007
+  - localPosition: {x: 2, y: -0.444, z: 0.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004007
+  - localPosition: {x: 2, y: -0.444, z: -0.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004007
+  - localPosition: {x: 2, y: -0.444, z: -0.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004007
+  - localPosition: {x: 2, y: -0.444, z: -0.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004007
+  - localPosition: {x: 2, y: -0.444, z: -0.875}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004007
+  - localPosition: {x: 2, y: -0.222, z: -1}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004008
+  - localPosition: {x: 2, y: -0.222, z: -0.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004008
+  - localPosition: {x: 2, y: -0.222, z: -0.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004008
+  - localPosition: {x: 2, y: -0.222, z: -0.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004008
+  - localPosition: {x: 2, y: -1.111, z: 0.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004004
+  - localPosition: {x: 2, y: 0, z: -0.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004009
+  - localPosition: {x: 2, y: 0, z: -0.875}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004009
+  - localPosition: {x: 2, y: 0, z: -1.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004009
+  - localPosition: {x: 2, y: 0, z: -1.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004009
+  - localPosition: {x: 2, y: 0, z: -1.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004009
+  - localPosition: {x: 2, y: -0.444, z: -1.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004007
+  - localPosition: {x: 2, y: -0.222, z: 1.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004008
+  - localPosition: {x: 2, y: -0.222, z: 1.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004008
+  - localPosition: {x: 2, y: -0.222, z: 1}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004008
+  - localPosition: {x: 2, y: -0.222, z: 0.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004008
+  - localPosition: {x: 2, y: -0.222, z: 0.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004008
+  - localPosition: {x: 2, y: -0.222, z: 0.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004008
+  - localPosition: {x: 2, y: -0.222, z: 0}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004008
+  - localPosition: {x: 2, y: -0.222, z: 1.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004008
+  - localPosition: {x: 2, y: -0.444, z: -1.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004007
+  - localPosition: {x: 2, y: -0.222, z: -1.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004008
+  - localPosition: {x: 2, y: -0.889, z: 1.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004005
+  - localPosition: {x: 2, y: -0.889, z: 0.875}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004005
+  - localPosition: {x: 2, y: -0.889, z: 0.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004005
+  - localPosition: {x: 2, y: -0.889, z: 0.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004005
+  - localPosition: {x: 2, y: -0.889, z: 0.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004005
+  - localPosition: {x: 2, y: -0.889, z: -0.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004005
+  - localPosition: {x: 2, y: -0.889, z: -0.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004005
+  - localPosition: {x: 2, y: -0.889, z: 1.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004005
+  - localPosition: {x: 2, y: -0.889, z: -0.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004005
+  - localPosition: {x: 2, y: -0.889, z: -1.125}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004005
+  - localPosition: {x: 2, y: -0.889, z: -1.375}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004005
+  - localPosition: {x: 2, y: -0.889, z: -1.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004005
+  - localPosition: {x: 2, y: -1.111, z: 1.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004004
+  - localPosition: {x: 2, y: -0.444, z: -1.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004007
+  - localPosition: {x: 2, y: -0.889, z: -0.875}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004005
+  - localPosition: {x: 2, y: -0.889, z: 1.625}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004005
+  - localPosition: {x: 2, y: -1.111, z: 1.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004004
+  - localPosition: {x: 2, y: -0.667, z: 1.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004006
+  - localPosition: {x: 2, y: -0.667, z: 1.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004006
+  - localPosition: {x: 2, y: -0.667, z: 1.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004006
+  - localPosition: {x: 2, y: -0.667, z: 1}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004006
+  - localPosition: {x: 2, y: -0.667, z: 0.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004006
+  - localPosition: {x: 2, y: -0.667, z: 0.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004006
+  - localPosition: {x: 2, y: -0.667, z: 0.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004006
+  - localPosition: {x: 2, y: -0.667, z: -0.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004006
+  - localPosition: {x: 2, y: -0.667, z: -0.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004006
+  - localPosition: {x: 2, y: -0.667, z: -0.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004006
+  - localPosition: {x: 2, y: -0.667, z: -1}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004006
+  - localPosition: {x: 2, y: -0.667, z: -1.25}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004006
+  - localPosition: {x: 2, y: -0.667, z: -1.5}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004006
+  - localPosition: {x: 2, y: -0.667, z: -1.75}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004006
+  - localPosition: {x: 2, y: -0.667, z: 0}
+    hexColor: '#4A2AC7'
+    shellIndex: 0
+    patchId: 1004006
+  - localPosition: {x: -2, y: 0.667, z: 1.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005012
+  - localPosition: {x: -2, y: 0.667, z: 1.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005012
+  - localPosition: {x: -2, y: 0.667, z: 1}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005012
+  - localPosition: {x: -2, y: 0.667, z: 0.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005012
+  - localPosition: {x: -2, y: 0.667, z: 0.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005012
+  - localPosition: {x: -2, y: 0.667, z: 0.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005012
+  - localPosition: {x: -2, y: 0.667, z: -0.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005012
+  - localPosition: {x: -2, y: 0.667, z: -0.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005012
+  - localPosition: {x: -2, y: 0.667, z: -0.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005012
+  - localPosition: {x: -2, y: 0.667, z: -1}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005012
+  - localPosition: {x: -2, y: 0.667, z: -1.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005012
+  - localPosition: {x: -2, y: 0.667, z: -1.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005012
+  - localPosition: {x: -2, y: 0.667, z: -1.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005012
+  - localPosition: {x: -2, y: 0.667, z: 1.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005012
+  - localPosition: {x: -2, y: 0.667, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005012
+  - localPosition: {x: -2, y: 0.889, z: 0.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005013
+  - localPosition: {x: -2, y: 0.889, z: -1.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005013
+  - localPosition: {x: -2, y: 1.111, z: -1.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005014
+  - localPosition: {x: -2, y: 0.889, z: 1.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005013
+  - localPosition: {x: -2, y: 0.889, z: 1.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005013
+  - localPosition: {x: -2, y: 0.889, z: 1.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005013
+  - localPosition: {x: -2, y: 0.889, z: 0.875}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005013
+  - localPosition: {x: -2, y: 0.889, z: 0.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005013
+  - localPosition: {x: -2, y: 0.889, z: -0.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005013
+  - localPosition: {x: -2, y: 0.889, z: -0.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005013
+  - localPosition: {x: -2, y: 0.889, z: -0.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005013
+  - localPosition: {x: -2, y: 0.889, z: -0.875}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005013
+  - localPosition: {x: -2, y: 0.889, z: -1.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005013
+  - localPosition: {x: -2, y: 0.889, z: -1.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005013
+  - localPosition: {x: -2, y: 0.889, z: 0.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005013
+  - localPosition: {x: -2, y: 0.444, z: 1.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005011
+  - localPosition: {x: -2, y: 0, z: 0.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005009
+  - localPosition: {x: -2, y: 0.444, z: 1.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005011
+  - localPosition: {x: -2, y: 0.222, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005010
+  - localPosition: {x: -2, y: 0.222, z: -0.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005010
+  - localPosition: {x: -2, y: 0.222, z: -0.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005010
+  - localPosition: {x: -2, y: 0.222, z: -0.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005010
+  - localPosition: {x: -2, y: 0.222, z: -1}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005010
+  - localPosition: {x: -2, y: 0.222, z: -1.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005010
+  - localPosition: {x: -2, y: 0.222, z: -1.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005010
+  - localPosition: {x: -2, y: 0.222, z: -1.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005010
+  - localPosition: {x: -2, y: 0, z: 1.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005009
+  - localPosition: {x: -2, y: 0, z: 1.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005009
+  - localPosition: {x: -2, y: 0, z: 1.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005009
+  - localPosition: {x: -2, y: 0, z: 0.875}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005009
+  - localPosition: {x: -2, y: 0, z: 0.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005009
+  - localPosition: {x: -2, y: 0.222, z: 0.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005010
+  - localPosition: {x: -2, y: 0.222, z: 0.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005010
+  - localPosition: {x: -2, y: 0.222, z: 0.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005010
+  - localPosition: {x: -2, y: 0.222, z: 1}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005010
+  - localPosition: {x: -2, y: 0.444, z: 0.875}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005011
+  - localPosition: {x: -2, y: 0.444, z: 0.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005011
+  - localPosition: {x: -2, y: 0.444, z: 0.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005011
+  - localPosition: {x: -2, y: 0.444, z: 0.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005011
+  - localPosition: {x: -2, y: 0.444, z: -0.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005011
+  - localPosition: {x: -2, y: 0.444, z: -0.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005011
+  - localPosition: {x: -2, y: 0.444, z: -0.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005011
+  - localPosition: {x: -2, y: 0.444, z: 1.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005011
+  - localPosition: {x: -2, y: 0.444, z: -0.875}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005011
+  - localPosition: {x: -2, y: 0.444, z: -1.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005011
+  - localPosition: {x: -2, y: 0.444, z: -1.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005011
+  - localPosition: {x: -2, y: 0.222, z: 1.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005010
+  - localPosition: {x: -2, y: 0.222, z: 1.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005010
+  - localPosition: {x: -2, y: 0.222, z: 1.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005010
+  - localPosition: {x: -2, y: 0.444, z: -1.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005011
+  - localPosition: {x: -2, y: 1.111, z: -1.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005014
+  - localPosition: {x: -2, y: 1.111, z: -1}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005014
+  - localPosition: {x: -2, y: 1.778, z: 0.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005017
+  - localPosition: {x: -2, y: 1.778, z: 0.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005017
+  - localPosition: {x: -2, y: 1.778, z: 0.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005017
+  - localPosition: {x: -2, y: 1.778, z: -0.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005017
+  - localPosition: {x: -2, y: 1.778, z: -0.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005017
+  - localPosition: {x: -2, y: 1.778, z: -0.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005017
+  - localPosition: {x: -2, y: 1.778, z: -0.875}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005017
+  - localPosition: {x: -2, y: 1.778, z: 0.875}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005017
+  - localPosition: {x: -2, y: 1.778, z: -1.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005017
+  - localPosition: {x: -2, y: 1.778, z: -1.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005017
+  - localPosition: {x: -2, y: 1.556, z: 1.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005016
+  - localPosition: {x: -2, y: 1.556, z: 1.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005016
+  - localPosition: {x: -2, y: 1.556, z: 1.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005016
+  - localPosition: {x: -2, y: 1.556, z: 1}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005016
+  - localPosition: {x: -2, y: 1.778, z: -1.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005017
+  - localPosition: {x: -2, y: 1.556, z: 0.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005016
+  - localPosition: {x: -2, y: 1.778, z: 1.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005017
+  - localPosition: {x: -2, y: 1.778, z: 1.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005017
+  - localPosition: {x: -2, y: 0, z: 0.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005009
+  - localPosition: {x: -2, y: 1.778, z: 1.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005017
+  - localPosition: {x: -2, y: 1.111, z: -1.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005014
+  - localPosition: {x: -2, y: 1.556, z: 0.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005016
+  - localPosition: {x: -2, y: 1.556, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005016
+  - localPosition: {x: -2, y: 1.333, z: -1.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005015
+  - localPosition: {x: -2, y: 1.333, z: -1.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005015
+  - localPosition: {x: -2, y: 1.333, z: -1.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005015
+  - localPosition: {x: -2, y: 1.111, z: 1.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005014
+  - localPosition: {x: -2, y: 1.111, z: 1.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005014
+  - localPosition: {x: -2, y: 1.333, z: -0.875}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005015
+  - localPosition: {x: -2, y: 1.111, z: 1.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005014
+  - localPosition: {x: -2, y: 1.111, z: 0.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005014
+  - localPosition: {x: -2, y: 1.111, z: 0.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005014
+  - localPosition: {x: -2, y: 1.111, z: 0.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005014
+  - localPosition: {x: -2, y: 1.111, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005014
+  - localPosition: {x: -2, y: 1.111, z: -0.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005014
+  - localPosition: {x: -2, y: 1.111, z: -0.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005014
+  - localPosition: {x: -2, y: 1.111, z: -0.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005014
+  - localPosition: {x: -2, y: 1.111, z: 1}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005014
+  - localPosition: {x: -2, y: 1.556, z: 0.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005016
+  - localPosition: {x: -2, y: 1.333, z: -0.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005015
+  - localPosition: {x: -2, y: 1.333, z: -0.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005015
+  - localPosition: {x: -2, y: 1.556, z: -0.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005016
+  - localPosition: {x: -2, y: 1.556, z: -0.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005016
+  - localPosition: {x: -2, y: 1.556, z: -0.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005016
+  - localPosition: {x: -2, y: 1.556, z: -1}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005016
+  - localPosition: {x: -2, y: 1.556, z: -1.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005016
+  - localPosition: {x: -2, y: 1.556, z: -1.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005016
+  - localPosition: {x: -2, y: 1.556, z: -1.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005016
+  - localPosition: {x: -2, y: 1.333, z: -0.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005015
+  - localPosition: {x: -2, y: 1.333, z: 1.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005015
+  - localPosition: {x: -2, y: 1.333, z: 1.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005015
+  - localPosition: {x: -2, y: 1.333, z: 1.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005015
+  - localPosition: {x: -2, y: 1.333, z: 0.875}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005015
+  - localPosition: {x: -2, y: 1.333, z: 0.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005015
+  - localPosition: {x: -2, y: 1.333, z: 0.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005015
+  - localPosition: {x: -2, y: 1.333, z: 0.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005015
+  - localPosition: {x: -2, y: 0, z: -0.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005009
+  - localPosition: {x: -2, y: -1.111, z: 1}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005004
+  - localPosition: {x: -2, y: 0, z: -0.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005009
+  - localPosition: {x: -2, y: -1.333, z: -1.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005003
+  - localPosition: {x: -2, y: -1.333, z: -1.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005003
+  - localPosition: {x: -2, y: -1.333, z: -1.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005003
+  - localPosition: {x: -2, y: -1.556, z: 1.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005002
+  - localPosition: {x: -2, y: -1.556, z: 1.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005002
+  - localPosition: {x: -2, y: -1.556, z: 1.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005002
+  - localPosition: {x: -2, y: -1.556, z: 1}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005002
+  - localPosition: {x: -2, y: -1.556, z: 0.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005002
+  - localPosition: {x: -2, y: -1.556, z: 0.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005002
+  - localPosition: {x: -2, y: -1.556, z: 0.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005002
+  - localPosition: {x: -2, y: -1.556, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005002
+  - localPosition: {x: -2, y: -1.556, z: -0.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005002
+  - localPosition: {x: -2, y: -1.556, z: -0.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005002
+  - localPosition: {x: -2, y: -1.333, z: -0.875}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005003
+  - localPosition: {x: -2, y: -1.333, z: -0.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005003
+  - localPosition: {x: -2, y: -1.333, z: -0.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005003
+  - localPosition: {x: -2, y: -1.333, z: -0.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005003
+  - localPosition: {x: -2, y: -1.111, z: -0.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005004
+  - localPosition: {x: -2, y: -1.111, z: -0.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005004
+  - localPosition: {x: -2, y: -1.111, z: -0.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005004
+  - localPosition: {x: -2, y: -1.111, z: -1}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005004
+  - localPosition: {x: -2, y: -1.111, z: -1.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005004
+  - localPosition: {x: -2, y: -1.111, z: -1.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005004
+  - localPosition: {x: -2, y: -1.111, z: -1.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005004
+  - localPosition: {x: -2, y: -1.556, z: -0.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005002
+  - localPosition: {x: -2, y: -1.333, z: 1.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005003
+  - localPosition: {x: -2, y: -1.333, z: 1.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005003
+  - localPosition: {x: -2, y: -1.333, z: 1.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005003
+  - localPosition: {x: -2, y: -1.333, z: 0.875}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005003
+  - localPosition: {x: -2, y: -1.333, z: 0.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005003
+  - localPosition: {x: -2, y: -1.333, z: 0.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005003
+  - localPosition: {x: -2, y: -1.333, z: 0.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005003
+  - localPosition: {x: -2, y: -1.556, z: -1}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005002
+  - localPosition: {x: -2, y: -1.556, z: -1.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005002
+  - localPosition: {x: -2, y: -1.556, z: -1.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005002
+  - localPosition: {x: -2, y: -1.111, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005004
+  - localPosition: {x: -2, y: -1.778, z: -1.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005001
+  - localPosition: {x: -2, y: -1.556, z: -1.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005002
+  - localPosition: {x: -2, y: -1.778, z: 1.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005001
+  - localPosition: {x: -2, y: -1.778, z: 1.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005001
+  - localPosition: {x: -2, y: -1.778, z: 1.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005001
+  - localPosition: {x: -2, y: -1.778, z: 0.875}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005001
+  - localPosition: {x: -2, y: -1.778, z: 0.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005001
+  - localPosition: {x: -2, y: -1.778, z: 0.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005001
+  - localPosition: {x: -2, y: -1.778, z: -0.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005001
+  - localPosition: {x: -2, y: -1.778, z: -0.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005001
+  - localPosition: {x: -2, y: -1.778, z: -0.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005001
+  - localPosition: {x: -2, y: -1.778, z: -0.875}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005001
+  - localPosition: {x: -2, y: -1.778, z: -1.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005001
+  - localPosition: {x: -2, y: -1.778, z: -1.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005001
+  - localPosition: {x: -2, y: -1.778, z: 0.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005001
+  - localPosition: {x: -2, y: 0, z: -0.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005009
+  - localPosition: {x: -2, y: -1.111, z: 0.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005004
+  - localPosition: {x: -2, y: -1.111, z: 0.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005004
+  - localPosition: {x: -2, y: -0.222, z: -1.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005008
+  - localPosition: {x: -2, y: -0.444, z: 1.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005007
+  - localPosition: {x: -2, y: -0.444, z: 1.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005007
+  - localPosition: {x: -2, y: -0.444, z: 1.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005007
+  - localPosition: {x: -2, y: -0.444, z: 0.875}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005007
+  - localPosition: {x: -2, y: -0.444, z: 0.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005007
+  - localPosition: {x: -2, y: -0.444, z: 0.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005007
+  - localPosition: {x: -2, y: -0.444, z: 0.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005007
+  - localPosition: {x: -2, y: -0.444, z: -0.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005007
+  - localPosition: {x: -2, y: -0.444, z: -0.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005007
+  - localPosition: {x: -2, y: -0.444, z: -0.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005007
+  - localPosition: {x: -2, y: -0.444, z: -0.875}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005007
+  - localPosition: {x: -2, y: -0.444, z: -1.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005007
+  - localPosition: {x: -2, y: -0.222, z: -1.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005008
+  - localPosition: {x: -2, y: -0.222, z: -1.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005008
+  - localPosition: {x: -2, y: -0.222, z: -1}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005008
+  - localPosition: {x: -2, y: -0.222, z: -0.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005008
+  - localPosition: {x: -2, y: 0, z: -0.875}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005009
+  - localPosition: {x: -2, y: 0, z: -1.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005009
+  - localPosition: {x: -2, y: 0, z: -1.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005009
+  - localPosition: {x: -2, y: 0, z: -1.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005009
+  - localPosition: {x: -2, y: -0.222, z: 1.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005008
+  - localPosition: {x: -2, y: -0.444, z: -1.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005007
+  - localPosition: {x: -2, y: -0.222, z: 1.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005008
+  - localPosition: {x: -2, y: -0.222, z: 1}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005008
+  - localPosition: {x: -2, y: -0.222, z: 0.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005008
+  - localPosition: {x: -2, y: -0.222, z: 0.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005008
+  - localPosition: {x: -2, y: -0.222, z: 0.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005008
+  - localPosition: {x: -2, y: -0.222, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005008
+  - localPosition: {x: -2, y: -0.222, z: -0.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005008
+  - localPosition: {x: -2, y: -0.222, z: -0.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005008
+  - localPosition: {x: -2, y: -0.222, z: 1.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005008
+  - localPosition: {x: -2, y: -0.444, z: -1.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005007
+  - localPosition: {x: -2, y: -0.889, z: 0.875}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005005
+  - localPosition: {x: -2, y: -0.889, z: 0.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005005
+  - localPosition: {x: -2, y: -0.889, z: 0.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005005
+  - localPosition: {x: -2, y: -0.889, z: 0.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005005
+  - localPosition: {x: -2, y: -0.889, z: -0.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005005
+  - localPosition: {x: -2, y: -0.889, z: -0.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005005
+  - localPosition: {x: -2, y: -0.889, z: -0.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005005
+  - localPosition: {x: -2, y: -0.889, z: 1.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005005
+  - localPosition: {x: -2, y: -0.889, z: -0.875}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005005
+  - localPosition: {x: -2, y: -0.889, z: -1.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005005
+  - localPosition: {x: -2, y: -0.889, z: -1.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005005
+  - localPosition: {x: -2, y: -1.111, z: 1.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005004
+  - localPosition: {x: -2, y: -1.111, z: 1.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005004
+  - localPosition: {x: -2, y: -1.111, z: 1.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005004
+  - localPosition: {x: -2, y: -0.889, z: -1.125}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005005
+  - localPosition: {x: -2, y: -1.111, z: 0.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005004
+  - localPosition: {x: -2, y: -0.889, z: 1.375}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005005
+  - localPosition: {x: -2, y: -0.667, z: 1.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005006
+  - localPosition: {x: -2, y: -0.667, z: 1.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005006
+  - localPosition: {x: -2, y: -0.667, z: 1.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005006
+  - localPosition: {x: -2, y: -0.667, z: 1}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005006
+  - localPosition: {x: -2, y: -0.667, z: 0.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005006
+  - localPosition: {x: -2, y: -0.667, z: 0.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005006
+  - localPosition: {x: -2, y: -0.667, z: 0.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005006
+  - localPosition: {x: -2, y: -0.889, z: 1.625}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005005
+  - localPosition: {x: -2, y: -0.667, z: 0}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005006
+  - localPosition: {x: -2, y: -0.667, z: -0.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005006
+  - localPosition: {x: -2, y: -0.667, z: -0.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005006
+  - localPosition: {x: -2, y: -0.667, z: -1}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005006
+  - localPosition: {x: -2, y: -0.667, z: -1.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005006
+  - localPosition: {x: -2, y: -0.667, z: -1.5}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005006
+  - localPosition: {x: -2, y: -0.667, z: -1.75}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005006
+  - localPosition: {x: -2, y: -0.667, z: -0.25}
+    hexColor: '#F4D44D'
+    shellIndex: 0
+    patchId: 1005006
