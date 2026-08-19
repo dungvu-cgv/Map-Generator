@@ -8,6 +8,7 @@ namespace PearlGem.MapBaker
     {
         public Vector3 localPosition;
         public string hexColor;
+        public int gradientPresetIndex = -1;
         public int shellIndex;
         public int patchId;
     }

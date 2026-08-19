@@ -4,16 +4,19 @@ using System.IO;
 using System.Linq;
 using UnityEditor;
 using UnityEngine;
+using PearlGem.GradientDemo;
 
 namespace PearlGem.MapBaker
 {
     public sealed class PearlUniformSurfaceBakerWindow : EditorWindow
     {
         private enum SourceMode { Cube, Cylinder, Mesh }
-        private enum ColorMode { Patch, HeightBands, SurfaceOrder }
+        private enum ColorMode { Patch, HeightBands, SurfaceOrder, RandomRegions }
 
         private SourceMode sourceMode = SourceMode.Cylinder;
         private ColorMode colorMode = ColorMode.Patch;
+        private int colorThickness = 1;
+        private int randomRegionCount = 8, minimumPearlsPerRegion = 100, regionRandomSeed = 12345;
         private string levelName = "Pearl Uniform Surface";
         private string outputPath = "Assets/Levels/PearlUniformSurface.asset";
         private Mesh sourceMesh;
@@ -27,6 +30,8 @@ namespace PearlGem.MapBaker
         private int heightBandCount = 4;
         private string[] palette = { "#45E8B8", "#4A2AC7", "#F4D44D", "#F04491" };
         private int paletteColorCount = 3;
+        private GradientPearlPalette gradientPalette;
+        [SerializeField] private GradientPresetSelection gradientSelection = new GradientPresetSelection();
         private PreviewStats lastStats;
 
         [MenuItem("Tools/Pearl Gem/Map Baker Export/Pearl Uniform Surface Baker")]
@@ -40,11 +45,14 @@ namespace PearlGem.MapBaker
         {
             EditorGUILayout.LabelField("Baked Uniform Surface", EditorStyles.boldLabel);
             EditorGUILayout.HelpBox(
-                "Generates pearls on hard surface patches, merges all candidates, then applies one global 3D distance filter.",
+                "Uses a square grid for cube faces, a wrapped staggered grid for cylinders, and triangle sampling for arbitrary meshes. " +
+                "All surface candidates are merged before one global 3D distance filter is applied.",
                 MessageType.Info);
 
             sourceMode = (SourceMode)EditorGUILayout.EnumPopup("Source", sourceMode);
             colorMode = (ColorMode)EditorGUILayout.EnumPopup("Color Mode", colorMode);
+            colorThickness = Mathf.Max(1, EditorGUILayout.IntField("Color Thickness", colorThickness));
+            DrawRandomRegionSettings();
             levelName = EditorGUILayout.TextField("Level Name", levelName);
             outputPath = EditorGUILayout.TextField("Output Asset", outputPath);
             pearlSpacing = Mathf.Max(0.03f, EditorGUILayout.FloatField("Pearl Spacing", pearlSpacing));
@@ -69,9 +77,7 @@ namespace PearlGem.MapBaker
 
             EditorGUILayout.Space();
             EditorGUILayout.LabelField("Palette", EditorStyles.boldLabel);
-            paletteColorCount = EditorGUILayout.IntSlider("Color Count", paletteColorCount, 1, 8);
-            EnsurePaletteSize();
-            for (int i = 0; i < paletteColorCount; i++) palette[i] = EditorGUILayout.TextField("Color " + (i + 1), palette[i]);
+            gradientPalette = GradientBakerPaletteUtility.DrawPaletteField(gradientPalette, gradientSelection);
 
             EditorGUILayout.Space();
             if (GUILayout.Button("Bake Uniform Surface Asset", GUILayout.Height(40f))) Bake();
@@ -94,6 +100,8 @@ namespace PearlGem.MapBaker
                 ValidateInputs();
                 var candidates = BuildCandidates();
                 var layout = FilterCandidates(candidates);
+                ApplyRandomRegions(layout);
+                GradientBakerPaletteUtility.ApplyPresetIndices(layout, gradientPalette, gradientSelection);
                 var asset = SaveAsset(layout);
                 AssignToOpenSceneMap(asset);
                 lastStats = CalculateStats(candidates.Count, layout);
@@ -105,6 +113,19 @@ namespace PearlGem.MapBaker
                 Debug.LogException(exception);
                 EditorUtility.DisplayDialog("Bake failed", exception.Message, "OK");
             }
+        }
+
+        private void DrawRandomRegionSettings()
+        {
+            if (colorMode != ColorMode.RandomRegions) return;
+            randomRegionCount = EditorGUILayout.IntSlider("Random Region Count", randomRegionCount, 1, 64);
+            minimumPearlsPerRegion = Mathf.Max(100, EditorGUILayout.IntField("Minimum Pearls Per Region", minimumPearlsPerRegion));
+            regionRandomSeed = EditorGUILayout.IntField("Region Random Seed", regionRandomSeed);
+        }
+
+        private void ApplyRandomRegions(List<BallLayoutEntry> layout)
+        {
+            if (colorMode == ColorMode.RandomRegions) PearlRandomRegionColorizer.Apply(layout, GetActivePalette(), randomRegionCount, minimumPearlsPerRegion, regionRandomSeed);
         }
 
         private List<Candidate> BuildCandidates()
@@ -125,12 +146,12 @@ namespace PearlGem.MapBaker
         {
             Vector3 half = Vector3.Max(Vector3.one * pearlSpacing, size * 0.5f - Vector3.one * shell * shellSpacing);
             AddCubeEdges(candidates, shell, half);
-            AddPlanePatch(candidates, shell, 0, Vector3.forward, new Vector3(half.x, half.y, half.z), half.x, half.y);
-            AddPlanePatch(candidates, shell, 1, Vector3.back, new Vector3(half.x, half.y, half.z), half.x, half.y);
-            AddPlanePatch(candidates, shell, 2, Vector3.up, new Vector3(half.x, half.y, half.z), half.x, half.z);
-            AddPlanePatch(candidates, shell, 3, Vector3.down, new Vector3(half.x, half.y, half.z), half.x, half.z);
-            AddPlanePatch(candidates, shell, 4, Vector3.right, new Vector3(half.x, half.y, half.z), half.z, half.y);
-            AddPlanePatch(candidates, shell, 5, Vector3.left, new Vector3(half.x, half.y, half.z), half.z, half.y);
+            AddSquarePlanePatch(candidates, shell, 0, Vector3.forward, half, half.x, half.y);
+            AddSquarePlanePatch(candidates, shell, 1, Vector3.back, half, half.x, half.y);
+            AddSquarePlanePatch(candidates, shell, 2, Vector3.up, half, half.x, half.z);
+            AddSquarePlanePatch(candidates, shell, 3, Vector3.down, half, half.x, half.z);
+            AddSquarePlanePatch(candidates, shell, 4, Vector3.right, half, half.z, half.y);
+            AddSquarePlanePatch(candidates, shell, 5, Vector3.left, half, half.z, half.y);
         }
 
         private void AddCubeEdges(List<Candidate> candidates, int shell, Vector3 half)
@@ -160,19 +181,16 @@ namespace PearlGem.MapBaker
             }
         }
 
-        private void AddPlanePatch(List<Candidate> candidates, int shell, int patch, Vector3 normal, Vector3 half, float width, float height)
+        private void AddSquarePlanePatch(List<Candidate> candidates, int shell, int patch, Vector3 normal, Vector3 half, float width, float height)
         {
-            float rowHeight = pearlSpacing * Mathf.Sqrt(3f) * 0.5f;
-            int rows = Mathf.Max(1, Mathf.FloorToInt(height * 2f / rowHeight));
+            int rows = Mathf.Max(1, Mathf.FloorToInt(height * 2f / pearlSpacing));
             int cols = Mathf.Max(1, Mathf.FloorToInt(width * 2f / pearlSpacing));
             for (int row = 0; row <= rows; row++)
             {
-                float v = Mathf.Lerp(-height, height, row / (float)rows);
-                float offset = (row & 1) * pearlSpacing * 0.5f;
+                float v = (row - rows * 0.5f) * pearlSpacing;
                 for (int col = 0; col <= cols; col++)
                 {
-                    float u = -width + col * pearlSpacing + offset;
-                    if (u > width) continue;
+                    float u = (col - cols * 0.5f) * pearlSpacing;
                     Vector3 p;
                     if (Mathf.Abs(normal.z) > 0.5f) p = new Vector3(u, v, normal.z * half.z);
                     else if (Mathf.Abs(normal.y) > 0.5f) p = new Vector3(u, normal.y * half.y, v);
@@ -305,14 +323,14 @@ namespace PearlGem.MapBaker
         private string PickColor(string[] activePalette, Candidate candidate)
         {
             if (activePalette.Length == 0) return "#FFFFFF";
-            if (colorMode == ColorMode.Patch) return activePalette[Mathf.Abs(candidate.patch) % activePalette.Length];
-            if (colorMode == ColorMode.SurfaceOrder) return activePalette[Mathf.Abs(candidate.row + candidate.column) % activePalette.Length];
+            if (colorMode == ColorMode.Patch) return activePalette[Mathf.Abs(candidate.patch) / colorThickness % activePalette.Length];
+            if (colorMode == ColorMode.SurfaceOrder) return activePalette[Mathf.Abs(candidate.row + candidate.column) / colorThickness % activePalette.Length];
             Bounds bounds = GetSourceBounds();
             float minY = bounds.min.y;
             float maxY = bounds.max.y;
             float y01 = Mathf.InverseLerp(maxY, minY, candidate.position.y);
             int band = Mathf.FloorToInt(Mathf.Clamp01(y01) * heightBandCount);
-            return activePalette[Mathf.Abs(band) % activePalette.Length];
+            return activePalette[Mathf.Abs(band) / colorThickness % activePalette.Length];
         }
 
         private static Vector3Int ToCell(Vector3 p, float cellSize)
@@ -408,6 +426,8 @@ namespace PearlGem.MapBaker
                 throw new InvalidOperationException("Output Asset must be an Assets/.../*.asset path.");
             if (sourceMode == SourceMode.Mesh && sourceMesh == null) throw new InvalidOperationException("Source Mesh is required.");
             EnsurePaletteSize();
+            GradientBakerPaletteUtility.Validate(gradientPalette, gradientSelection);
+            GradientBakerPaletteUtility.SyncLegacyPalette(gradientPalette, gradientSelection, ref palette, ref paletteColorCount);
             for (int i = 0; i < paletteColorCount; i++)
                 if (!ColorUtility.TryParseHtmlString(palette[i], out _)) throw new InvalidOperationException("Color " + (i + 1) + " is not a valid hex color.");
         }
@@ -441,6 +461,7 @@ namespace PearlGem.MapBaker
 
         private string[] GetActivePalette()
         {
+            if (gradientPalette != null) return GradientBakerPaletteUtility.GetMarkerColors(gradientPalette, gradientSelection);
             EnsurePaletteSize();
             return palette.Take(paletteColorCount).Select(BallColorUtilities.NormalizeHex).ToArray();
         }

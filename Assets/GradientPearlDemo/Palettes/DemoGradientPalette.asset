@@ -1,0 +1,233 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44a3d1d608d84c518a06eed4f76171b2, type: 3}
+  m_Name: DemoGradientPalette
+  m_EditorClassIdentifier: 
+  presets:
+  - name: Red
+    gradient:
+      serializedVersion: 2
+      key0: {r: 0.9748427, g: 0.35882434, b: 0.21765348, a: 1}
+      key1: {r: 0.8927331, g: 0.11095671, b: 0.0062283985, a: 1}
+      key2: {r: 1, g: 0.43942606, b: 0.1603772, a: 0}
+      key3: {r: 0.99371064, g: 0.49969783, b: 0.2656143, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 15549
+      ctime2: 38936
+      ctime3: 65535
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: -1
+      m_NumColorKeys: 4
+      m_NumAlphaKeys: 2
+  - name: Orange
+    gradient:
+      serializedVersion: 2
+      key0: {r: 1, g: 0.6231335, b: 0.29874206, a: 1}
+      key1: {r: 0.8238993, g: 0.4331171, b: 0, a: 1}
+      key2: {r: 1, g: 0.6062992, b: 0, a: 0}
+      key3: {r: 1, g: 0.8311397, b: 0.39308167, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 14135
+      ctime2: 32768
+      ctime3: 65535
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: -1
+      m_NumColorKeys: 4
+      m_NumAlphaKeys: 2
+  - name: Yellow
+    gradient:
+      serializedVersion: 2
+      key0: {r: 1, g: 0.93477833, b: 0.22327036, a: 1}
+      key1: {r: 0.8113208, g: 0.65834606, b: 0, a: 1}
+      key2: {r: 1, g: 0.928131, b: 0.3238992, a: 0}
+      key3: {r: 1, g: 0.9735563, b: 0.41823888, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 15934
+      ctime2: 43048
+      ctime3: 65535
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: -1
+      m_NumColorKeys: 4
+      m_NumAlphaKeys: 2
+  - name: Green
+    gradient:
+      serializedVersion: 2
+      key0: {r: 0.5377217, g: 0.9685534, b: 0.16142547, a: 1}
+      key1: {r: 0.037656683, g: 0.70440245, b: 0.049372215, a: 1}
+      key2: {r: 0.5411765, g: 0.8862746, b: 0, a: 0}
+      key3: {r: 0.77155155, g: 0.9622642, b: 0.20879304, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 257
+      ctime1: 16577
+      ctime2: 42534
+      ctime3: 65021
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: -1
+      m_NumColorKeys: 4
+      m_NumAlphaKeys: 2
+  - name: Blue
+    gradient:
+      serializedVersion: 2
+      key0: {r: 0.19182372, g: 0.53899795, b: 1, a: 1}
+      key1: {r: 0, g: 0.37954712, b: 0.8867924, a: 1}
+      key2: {r: 0.011764707, g: 0.54901963, b: 0.9803922, a: 0}
+      key3: {r: 0.023529401, g: 0.84659666, b: 0.98039216, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 900
+      ctime1: 14906
+      ctime2: 40349
+      ctime3: 65535
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: -1
+      m_NumColorKeys: 4
+      m_NumAlphaKeys: 2
+  - name: Purple
+    gradient:
+      serializedVersion: 2
+      key0: {r: 0.92016727, g: 0.34905648, b: 1, a: 1}
+      key1: {r: 0.5565351, g: 0.15052803, b: 0.8113208, a: 1}
+      key2: {r: 0.706756, g: 0.18551464, b: 0.8805031, a: 0}
+      key3: {r: 0.83921576, g: 0.41176474, b: 0.95294124, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 15292
+      ctime2: 38936
+      ctime3: 65535
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: -1
+      m_NumColorKeys: 4
+      m_NumAlphaKeys: 2
+  - name: Pink
+    gradient:
+      serializedVersion: 2
+      key0: {r: 0.98742133, g: 0.25151289, b: 0.98298794, a: 1}
+      key1: {r: 0.83137256, g: 0.01960784, b: 0.67287934, a: 1}
+      key2: {r: 0.9960785, g: 0.5411765, b: 0.8862746, a: 0}
+      key3: {r: 0.9921569, g: 0.7372549, b: 0.96470594, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 9381
+      ctime2: 41120
+      ctime3: 65535
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: -1
+      m_NumColorKeys: 4
+      m_NumAlphaKeys: 2
+  textureResolution: 256

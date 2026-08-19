@@ -4,6 +4,7 @@ using System.IO;
 using System.Linq;
 using UnityEditor;
 using UnityEngine;
+using PearlGem.GradientDemo;
 
 namespace PearlGem.MapBaker
 {
@@ -30,9 +31,13 @@ public sealed class MeshPearlLevelBakerWindow : EditorWindow
     private int layerCount = 3;
     private float layerSpacing = 0.27f;
     private int patchCount = 11;
+    private int minimumPearlsPerRegion = 100;
+    private int regionRandomSeed = 12345;
     private int paletteColorCount = 3;
     private bool fallbackToModelColors;
     private string[] palette = { "#45A9E8", "#F04491", "#F4D44D", "#F23B47", "#24C76B", "#9B5CFF" };
+    private GradientPearlPalette gradientPalette;
+    [SerializeField] private GradientPresetSelection gradientSelection = new GradientPresetSelection();
 
     [MenuItem("Tools/Pearl Gem/Map Baker Export/Mesh Level Baker")]
     private static void Open()
@@ -59,16 +64,16 @@ public sealed class MeshPearlLevelBakerWindow : EditorWindow
         layerCount = EditorGUILayout.IntSlider("Layers", layerCount, 1, 6);
         layerSpacing = EditorGUILayout.FloatField("Layer Spacing", layerSpacing);
         patchCount = EditorGUILayout.IntSlider("Patch Count", patchCount, 3, 24);
+        minimumPearlsPerRegion = Mathf.Max(100, EditorGUILayout.IntField("Minimum Pearls Per Region", minimumPearlsPerRegion));
+        regionRandomSeed = EditorGUILayout.IntField("Region Random Seed", regionRandomSeed);
+        EditorGUILayout.HelpBox(
+            "Auto-generated color regions are limited and merged so each region contains at least this many pearls whenever the layer itself is large enough.",
+            MessageType.None);
 
         EditorGUILayout.Space();
         EditorGUILayout.LabelField("Palette", EditorStyles.boldLabel);
+        gradientPalette = GradientBakerPaletteUtility.DrawPaletteField(gradientPalette, gradientSelection);
         fallbackToModelColors = EditorGUILayout.Toggle("Fallback To Model Colors", fallbackToModelColors);
-        paletteColorCount = EditorGUILayout.IntSlider("Color Count", paletteColorCount, 1, 8);
-        EnsurePaletteSize();
-        for (int i = 0; i < paletteColorCount; i++)
-        {
-            palette[i] = EditorGUILayout.TextField("Color " + (i + 1), palette[i]);
-        }
         if (GUILayout.Button("Load Palette From Level Config JSON"))
         {
             ApplyPaletteFromLevelConfig();
@@ -96,6 +101,7 @@ public sealed class MeshPearlLevelBakerWindow : EditorWindow
                 throw new InvalidOperationException("Unity could not reload the model after import.");
             List<SurfaceTriangle> triangles = ReadTriangles(sourceModel, out Bounds bounds);
             List<BallLayoutEntry> layout = GenerateLayout(triangles, bounds);
+            GradientBakerPaletteUtility.ApplyPresetIndices(layout, gradientPalette, gradientSelection);
             BakedPearlLevel asset = SaveAsset(layout, bounds);
             AssignToOpenSceneMap(asset, levelConfigPath);
             Debug.Log($"[Pearl Baker] Baked {layout.Count} pearls to {outputPath}");
@@ -129,6 +135,8 @@ public sealed class MeshPearlLevelBakerWindow : EditorWindow
         if (pearlSpacing <= 0.02f) throw new InvalidOperationException("Pearl Spacing is too small.");
         if (layerSpacing <= 0f) throw new InvalidOperationException("Layer Spacing must be positive.");
         EnsurePaletteSize();
+        GradientBakerPaletteUtility.Validate(gradientPalette, gradientSelection);
+        GradientBakerPaletteUtility.SyncLegacyPalette(gradientPalette, gradientSelection, ref palette, ref paletteColorCount);
         for (int i = 0; i < paletteColorCount; i++)
         {
             if (!ColorUtility.TryParseHtmlString(palette[i], out _))
@@ -397,9 +405,10 @@ public sealed class MeshPearlLevelBakerWindow : EditorWindow
     private void AppendPackedLayer(
         List<BallLayoutEntry> result, List<Vector3> points, int layer, List<SurfaceTriangle> triangles)
     {
-        int actualPatchCount = Mathf.Min(patchCount, points.Count);
-        int[] seeds = ChoosePatchSeeds(points, actualPatchCount);
+        int actualPatchCount = GetAllowedPatchCount(points.Count);
+        int[] seeds = ChoosePatchSeeds(points, actualPatchCount, regionRandomSeed + layer * 7919);
         int[] pointPatches = AssignPatches(points, seeds);
+        pointPatches = MergeSmallPatches(points, pointPatches, minimumPearlsPerRegion, out actualPatchCount);
         int[] patchColors = ColorPatchNeighbours(points, pointPatches, actualPatchCount, paletteColorCount);
         string[] activePalette = GetActivePalette();
 
@@ -417,6 +426,62 @@ public sealed class MeshPearlLevelBakerWindow : EditorWindow
                 patchId = layer * 1000 + patch
             });
         }
+    }
+
+    private int GetAllowedPatchCount(int pearlCount)
+    {
+        if (pearlCount <= 0) return 0;
+        int maximumFullRegions = Mathf.Max(1, pearlCount / Mathf.Max(1, minimumPearlsPerRegion));
+        return Mathf.Clamp(patchCount, 1, Mathf.Min(pearlCount, maximumFullRegions));
+    }
+
+    private static int[] MergeSmallPatches(
+        List<Vector3> points, int[] patches, int minimumSize, out int finalPatchCount)
+    {
+        minimumSize = Mathf.Max(1, minimumSize);
+        int patchCount = patches.Length == 0 ? 0 : patches.Max() + 1;
+        if (patchCount <= 1)
+        {
+            finalPatchCount = patchCount;
+            return patches;
+        }
+
+        while (patchCount > 1)
+        {
+            int[] amounts = new int[patchCount];
+            var centers = new Vector3[patchCount];
+            for (int i = 0; i < points.Count; i++)
+            {
+                amounts[patches[i]]++;
+                centers[patches[i]] += points[i];
+            }
+
+            for (int patch = 0; patch < patchCount; patch++)
+                if (amounts[patch] > 0) centers[patch] /= amounts[patch];
+
+            int smallPatch = -1;
+            for (int patch = 0; patch < patchCount; patch++)
+            {
+                if (amounts[patch] >= minimumSize) continue;
+                if (smallPatch < 0 || amounts[patch] < amounts[smallPatch]) smallPatch = patch;
+            }
+
+            if (smallPatch < 0) break;
+
+            int nearestPatch = Enumerable.Range(0, patchCount)
+                .Where(patch => patch != smallPatch && amounts[patch] > 0)
+                .OrderBy(patch => (centers[smallPatch] - centers[patch]).sqrMagnitude)
+                .First();
+            for (int i = 0; i < patches.Length; i++)
+            {
+                if (patches[i] == smallPatch) patches[i] = nearestPatch;
+                else if (patches[i] > smallPatch) patches[i]--;
+            }
+            patchCount--;
+        }
+
+        finalPatchCount = patchCount;
+        return patches;
     }
 
     private static float RadiusAtHeight(List<SurfaceTriangle> triangles, float y)
@@ -461,10 +526,10 @@ public sealed class MeshPearlLevelBakerWindow : EditorWindow
         }
     }
 
-    private static int[] ChoosePatchSeeds(List<Vector3> points, int count)
+    private static int[] ChoosePatchSeeds(List<Vector3> points, int count, int randomSeed)
     {
         var seeds = new int[count];
-        seeds[0] = 0;
+        seeds[0] = new System.Random(randomSeed).Next(points.Count);
         for (int seed = 1; seed < count; seed++)
         {
             float bestDistance = -1f;
@@ -584,6 +649,7 @@ public sealed class MeshPearlLevelBakerWindow : EditorWindow
 
     private string[] GetActivePalette()
     {
+        if (gradientPalette != null) return GradientBakerPaletteUtility.GetMarkerColors(gradientPalette, gradientSelection);
         EnsurePaletteSize();
         return palette
             .Take(paletteColorCount)

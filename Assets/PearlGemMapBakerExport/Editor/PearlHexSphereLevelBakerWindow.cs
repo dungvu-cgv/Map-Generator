@@ -4,6 +4,7 @@ using System.IO;
 using System.Linq;
 using UnityEditor;
 using UnityEngine;
+using PearlGem.GradientDemo;
 
 namespace PearlGem.MapBaker
 {
@@ -13,7 +14,9 @@ namespace PearlGem.MapBaker
         {
             HeightBands,
             DiagonalBands,
-            RadialBands
+            RadialBands,
+            RandomRegions,
+            SpiralBands
         }
 
         private string levelName = "Pearl Hex Sphere";
@@ -27,8 +30,12 @@ namespace PearlGem.MapBaker
         private int heightBandCount = 4;
         private int radialBandCount = 4;
         private ColorMode colorMode = ColorMode.DiagonalBands;
+        private int colorThickness = 1;
+        private int randomRegionCount = 8, minimumPearlsPerRegion = 100, regionRandomSeed = 12345;
         private string[] palette = { "#45E8B8", "#4A2AC7", "#F4D44D" };
         private int paletteColorCount = 2;
+        private GradientPearlPalette gradientPalette;
+        [SerializeField] private GradientPresetSelection gradientSelection = new GradientPresetSelection();
         private PreviewStats lastStats;
 
         [MenuItem("Tools/Pearl Gem/Map Baker Export/Pearl Hex Sphere Baker")]
@@ -54,17 +61,14 @@ namespace PearlGem.MapBaker
             diagonalSlope = EditorGUILayout.Slider("Diagonal Slope", diagonalSlope, -2f, 2f);
             diagonalBandWidth = EditorGUILayout.IntSlider("Diagonal Band Width", diagonalBandWidth, 1, 12);
             colorMode = (ColorMode)EditorGUILayout.EnumPopup("Color Mode", colorMode);
+            colorThickness = Mathf.Max(1, EditorGUILayout.IntField("Color Thickness", colorThickness));
+            DrawRandomRegionSettings();
             heightBandCount = EditorGUILayout.IntSlider("Height Band Count", heightBandCount, 1, 32);
             radialBandCount = EditorGUILayout.IntSlider("Radial Band Count", radialBandCount, 1, 32);
 
             EditorGUILayout.Space();
             EditorGUILayout.LabelField("Palette", EditorStyles.boldLabel);
-            paletteColorCount = EditorGUILayout.IntSlider("Color Count", paletteColorCount, 1, 8);
-            EnsurePaletteSize();
-            for (int i = 0; i < paletteColorCount; i++)
-            {
-                palette[i] = EditorGUILayout.TextField("Color " + (i + 1), palette[i]);
-            }
+            gradientPalette = GradientBakerPaletteUtility.DrawPaletteField(gradientPalette, gradientSelection);
 
             EditorGUILayout.Space();
             if (GUILayout.Button("Bake Hex Sphere Asset", GUILayout.Height(40f)))
@@ -89,6 +93,8 @@ namespace PearlGem.MapBaker
             {
                 ValidateInputs();
                 List<BallLayoutEntry> layout = BuildLayout(out int rowCount);
+                ApplyRandomRegions(layout);
+                GradientBakerPaletteUtility.ApplyPresetIndices(layout, gradientPalette, gradientSelection);
                 BakedPearlLevel asset = SaveAsset(layout);
                 AssignToOpenSceneMap(asset);
                 lastStats = CalculateStats(layout, rowCount);
@@ -100,6 +106,19 @@ namespace PearlGem.MapBaker
                 Debug.LogException(exception);
                 EditorUtility.DisplayDialog("Bake failed", exception.Message, "OK");
             }
+        }
+
+        private void DrawRandomRegionSettings()
+        {
+            if (colorMode != ColorMode.RandomRegions) return;
+            randomRegionCount = EditorGUILayout.IntSlider("Random Region Count", randomRegionCount, 1, 64);
+            minimumPearlsPerRegion = Mathf.Max(100, EditorGUILayout.IntField("Minimum Pearls Per Region", minimumPearlsPerRegion));
+            regionRandomSeed = EditorGUILayout.IntField("Region Random Seed", regionRandomSeed);
+        }
+
+        private void ApplyRandomRegions(List<BallLayoutEntry> layout)
+        {
+            if (colorMode == ColorMode.RandomRegions) PearlRandomRegionColorizer.Apply(layout, GetActivePalette(), randomRegionCount, minimumPearlsPerRegion, regionRandomSeed);
         }
 
         private List<BallLayoutEntry> BuildLayout(out int rowCount)
@@ -157,21 +176,36 @@ namespace PearlGem.MapBaker
             {
                 float height01 = Mathf.InverseLerp(1f, -1f, normalizedY);
                 int band = Mathf.FloorToInt(Mathf.Clamp01(height01) * heightBandCount);
-                return activePalette[Mathf.Abs(band) % activePalette.Length];
+                return activePalette[Mathf.Abs(band) / colorThickness % activePalette.Length];
             }
 
             if (colorMode == ColorMode.RadialBands)
             {
                 float radius01 = Mathf.Clamp01(Mathf.Sqrt(normalizedX * normalizedX + normalizedY * normalizedY));
                 int band = Mathf.FloorToInt(radius01 * radialBandCount);
-                return activePalette[Mathf.Abs(band) % activePalette.Length];
+                return activePalette[Mathf.Abs(band) / colorThickness % activePalette.Length];
             }
 
-            float longitude = Mathf.Repeat(angle / (Mathf.PI * 2f), 1f);
-            float mirroredLatitude = normalizedY >= 0f ? normalizedY : -normalizedY;
-            float direction = normalizedY >= 0f ? 1f : -1f;
-            int diagonal = Mathf.FloorToInt((longitude + direction * mirroredLatitude * diagonalSlope) * activePalette.Length * diagonalBandWidth);
-            return activePalette[Mathf.Abs(diagonal) % activePalette.Length];
+            if (colorMode == ColorMode.SpiralBands)
+            {
+                float longitude = Mathf.Repeat(angle / (Mathf.PI * 2f), 1f);
+                float mirroredLatitude = Mathf.Abs(normalizedY);
+                float direction = normalizedY >= 0f ? 1f : -1f;
+                float spiralPhase = Mathf.Repeat(longitude + direction * mirroredLatitude * diagonalSlope, 1f);
+                int spiralRegionCount = Mathf.Max(
+                    activePalette.Length * colorThickness,
+                    activePalette.Length * diagonalBandWidth * colorThickness);
+                int spiralRegion = Mathf.Min(
+                    spiralRegionCount - 1,
+                    Mathf.FloorToInt(spiralPhase * spiralRegionCount));
+                return activePalette[spiralRegion / colorThickness % activePalette.Length];
+            }
+
+            float extent = 1f + Mathf.Abs(diagonalSlope);
+            float projected01 = Mathf.Clamp01((normalizedX + normalizedY * diagonalSlope + extent) / (extent * 2f));
+            int regionCount = Mathf.Max(activePalette.Length, activePalette.Length * diagonalBandWidth);
+            int diagonal = Mathf.Min(regionCount - 1, Mathf.FloorToInt(projected01 * regionCount));
+            return activePalette[diagonal / colorThickness % activePalette.Length];
         }
 
         private BakedPearlLevel SaveAsset(List<BallLayoutEntry> layout)
@@ -268,6 +302,8 @@ namespace PearlGem.MapBaker
             }
 
             EnsurePaletteSize();
+            GradientBakerPaletteUtility.Validate(gradientPalette, gradientSelection);
+            GradientBakerPaletteUtility.SyncLegacyPalette(gradientPalette, gradientSelection, ref palette, ref paletteColorCount);
             for (int i = 0; i < paletteColorCount; i++)
             {
                 if (!ColorUtility.TryParseHtmlString(palette[i], out _))
@@ -305,6 +341,7 @@ namespace PearlGem.MapBaker
 
         private string[] GetActivePalette()
         {
+            if (gradientPalette != null) return GradientBakerPaletteUtility.GetMarkerColors(gradientPalette, gradientSelection);
             EnsurePaletteSize();
             return palette.Take(paletteColorCount).Select(BallColorUtilities.NormalizeHex).ToArray();
         }

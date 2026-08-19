@@ -1,0 +1,1659 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04e453ef7437faf41be8800bddc29a72, type: 3}
+  m_Name: 12
+  m_EditorClassIdentifier: 
+  levelName: Pearl Torus
+  sourceBoundsSize: {x: 6.25, y: 0.25, z: 6.25}
+  pearlSpacing: 0.175
+  layerCount: 1
+  pearls:
+  - localPosition: {x: 3.125, y: 0, z: 0}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 0
+  - localPosition: {x: 3.12, y: 0, z: 0.182}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 1
+  - localPosition: {x: 3.104, y: 0, z: 0.363}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 2
+  - localPosition: {x: 3.078, y: 0, z: 0.543}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 3
+  - localPosition: {x: 3.041, y: 0, z: 0.721}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 4
+  - localPosition: {x: 2.994, y: 0, z: 0.896}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 5
+  - localPosition: {x: 2.937, y: 0, z: 1.069}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 6
+  - localPosition: {x: 2.869, y: 0, z: 1.238}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 7
+  - localPosition: {x: 2.793, y: 0, z: 1.402}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 8
+  - localPosition: {x: 2.706, y: 0, z: 1.562}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 9
+  - localPosition: {x: 2.611, y: 0, z: 1.717}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 10
+  - localPosition: {x: 1.717, y: 0, z: 2.611}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 11
+  - localPosition: {x: 1.562, y: 0, z: 2.706}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 12
+  - localPosition: {x: 1.402, y: 0, z: 2.793}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 13
+  - localPosition: {x: 1.238, y: 0, z: 2.869}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 14
+  - localPosition: {x: 1.069, y: 0, z: 2.937}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 15
+  - localPosition: {x: 0.896, y: 0, z: 2.994}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 16
+  - localPosition: {x: 0.721, y: 0, z: 3.041}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 17
+  - localPosition: {x: 0.543, y: 0, z: 3.078}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 18
+  - localPosition: {x: 0.363, y: 0, z: 3.104}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 19
+  - localPosition: {x: 0.182, y: 0, z: 3.12}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 20
+  - localPosition: {x: -0, y: 0, z: 3.125}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 21
+  - localPosition: {x: -0.182, y: 0, z: 3.12}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 22
+  - localPosition: {x: -0.363, y: 0, z: 3.104}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 23
+  - localPosition: {x: -0.543, y: 0, z: 3.078}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 24
+  - localPosition: {x: -0.721, y: 0, z: 3.041}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 25
+  - localPosition: {x: -0.896, y: 0, z: 2.994}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 26
+  - localPosition: {x: -1.069, y: 0, z: 2.937}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 27
+  - localPosition: {x: -1.238, y: 0, z: 2.869}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 28
+  - localPosition: {x: -1.402, y: 0, z: 2.793}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 29
+  - localPosition: {x: -1.563, y: 0, z: 2.706}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 30
+  - localPosition: {x: -1.717, y: 0, z: 2.611}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 31
+  - localPosition: {x: -2.611, y: 0, z: 1.717}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 32
+  - localPosition: {x: -2.706, y: 0, z: 1.563}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 33
+  - localPosition: {x: -2.793, y: 0, z: 1.402}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 34
+  - localPosition: {x: -2.869, y: 0, z: 1.238}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 35
+  - localPosition: {x: -2.937, y: 0, z: 1.069}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 36
+  - localPosition: {x: -2.994, y: 0, z: 0.896}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 37
+  - localPosition: {x: -3.041, y: 0, z: 0.721}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 38
+  - localPosition: {x: -3.078, y: 0, z: 0.543}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 39
+  - localPosition: {x: -3.104, y: 0, z: 0.363}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 40
+  - localPosition: {x: -3.12, y: 0, z: 0.182}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 41
+  - localPosition: {x: -3.125, y: 0, z: -0}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 42
+  - localPosition: {x: -3.12, y: 0, z: -0.182}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 43
+  - localPosition: {x: -3.104, y: 0, z: -0.363}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 44
+  - localPosition: {x: -3.078, y: 0, z: -0.543}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 45
+  - localPosition: {x: -3.041, y: 0, z: -0.721}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 46
+  - localPosition: {x: -2.994, y: 0, z: -0.896}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 47
+  - localPosition: {x: -2.937, y: 0, z: -1.069}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 48
+  - localPosition: {x: -2.869, y: 0, z: -1.238}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 49
+  - localPosition: {x: -2.793, y: 0, z: -1.402}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 50
+  - localPosition: {x: -2.706, y: 0, z: -1.563}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 51
+  - localPosition: {x: -2.611, y: 0, z: -1.717}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 52
+  - localPosition: {x: -1.717, y: 0, z: -2.611}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 53
+  - localPosition: {x: -1.562, y: 0, z: -2.706}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 54
+  - localPosition: {x: -1.402, y: 0, z: -2.793}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 55
+  - localPosition: {x: -1.238, y: 0, z: -2.869}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 56
+  - localPosition: {x: -1.069, y: 0, z: -2.937}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 57
+  - localPosition: {x: -0.896, y: 0, z: -2.994}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 58
+  - localPosition: {x: -0.721, y: 0, z: -3.041}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 59
+  - localPosition: {x: -0.543, y: 0, z: -3.078}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 60
+  - localPosition: {x: -0.363, y: 0, z: -3.104}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 61
+  - localPosition: {x: -0.182, y: 0, z: -3.12}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 62
+  - localPosition: {x: 0, y: 0, z: -3.125}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 63
+  - localPosition: {x: 0.182, y: 0, z: -3.12}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 64
+  - localPosition: {x: 0.363, y: 0, z: -3.104}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 65
+  - localPosition: {x: 0.543, y: 0, z: -3.078}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 66
+  - localPosition: {x: 0.721, y: 0, z: -3.041}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 67
+  - localPosition: {x: 0.896, y: 0, z: -2.994}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 68
+  - localPosition: {x: 1.069, y: 0, z: -2.937}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 69
+  - localPosition: {x: 1.238, y: 0, z: -2.869}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 70
+  - localPosition: {x: 1.402, y: 0, z: -2.793}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 71
+  - localPosition: {x: 1.562, y: 0, z: -2.706}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 72
+  - localPosition: {x: 1.717, y: 0, z: -2.611}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 73
+  - localPosition: {x: 2.611, y: 0, z: -1.717}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 74
+  - localPosition: {x: 2.706, y: 0, z: -1.562}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 75
+  - localPosition: {x: 2.793, y: 0, z: -1.402}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 76
+  - localPosition: {x: 2.869, y: 0, z: -1.238}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 77
+  - localPosition: {x: 2.937, y: 0, z: -1.069}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 78
+  - localPosition: {x: 2.994, y: 0, z: -0.896}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 79
+  - localPosition: {x: 3.041, y: 0, z: -0.721}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 80
+  - localPosition: {x: 3.078, y: 0, z: -0.543}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 81
+  - localPosition: {x: 3.104, y: 0, z: -0.363}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 82
+  - localPosition: {x: 3.12, y: 0, z: -0.182}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 83
+  - localPosition: {x: 2.999, y: 0.125, z: 0.087}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 84
+  - localPosition: {x: 2.989, y: 0.125, z: 0.261}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 85
+  - localPosition: {x: 2.968, y: 0.125, z: 0.435}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 86
+  - localPosition: {x: 2.938, y: 0.125, z: 0.607}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 87
+  - localPosition: {x: 2.898, y: 0.125, z: 0.776}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 88
+  - localPosition: {x: 2.848, y: 0.125, z: 0.944}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 89
+  - localPosition: {x: 2.788, y: 0.125, z: 1.108}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 90
+  - localPosition: {x: 2.719, y: 0.125, z: 1.268}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 91
+  - localPosition: {x: 2.641, y: 0.125, z: 1.424}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 92
+  - localPosition: {x: 2.553, y: 0.125, z: 1.575}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 93
+  - localPosition: {x: 1.575, y: 0.125, z: 2.553}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 94
+  - localPosition: {x: 1.424, y: 0.125, z: 2.641}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 95
+  - localPosition: {x: 1.268, y: 0.125, z: 2.719}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 96
+  - localPosition: {x: 1.108, y: 0.125, z: 2.788}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 97
+  - localPosition: {x: 0.944, y: 0.125, z: 2.848}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 98
+  - localPosition: {x: 0.776, y: 0.125, z: 2.898}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 99
+  - localPosition: {x: 0.607, y: 0.125, z: 2.938}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 100
+  - localPosition: {x: 0.435, y: 0.125, z: 2.968}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 101
+  - localPosition: {x: 0.261, y: 0.125, z: 2.989}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 102
+  - localPosition: {x: 0.087, y: 0.125, z: 2.999}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 103
+  - localPosition: {x: -0.087, y: 0.125, z: 2.999}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 104
+  - localPosition: {x: -0.261, y: 0.125, z: 2.989}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 105
+  - localPosition: {x: -0.435, y: 0.125, z: 2.968}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 106
+  - localPosition: {x: -0.607, y: 0.125, z: 2.938}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 107
+  - localPosition: {x: -0.776, y: 0.125, z: 2.898}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 108
+  - localPosition: {x: -0.944, y: 0.125, z: 2.848}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 109
+  - localPosition: {x: -1.108, y: 0.125, z: 2.788}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 110
+  - localPosition: {x: -1.268, y: 0.125, z: 2.719}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 111
+  - localPosition: {x: -1.424, y: 0.125, z: 2.641}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 112
+  - localPosition: {x: -1.575, y: 0.125, z: 2.553}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 113
+  - localPosition: {x: -2.553, y: 0.125, z: 1.575}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 114
+  - localPosition: {x: -2.641, y: 0.125, z: 1.424}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 115
+  - localPosition: {x: -2.719, y: 0.125, z: 1.268}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 116
+  - localPosition: {x: -2.788, y: 0.125, z: 1.108}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 117
+  - localPosition: {x: -2.848, y: 0.125, z: 0.944}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 118
+  - localPosition: {x: -2.898, y: 0.125, z: 0.776}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 119
+  - localPosition: {x: -2.938, y: 0.125, z: 0.607}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 120
+  - localPosition: {x: -2.968, y: 0.125, z: 0.435}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 121
+  - localPosition: {x: -2.989, y: 0.125, z: 0.261}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 122
+  - localPosition: {x: -2.999, y: 0.125, z: 0.087}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 123
+  - localPosition: {x: -2.999, y: 0.125, z: -0.087}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 124
+  - localPosition: {x: -2.989, y: 0.125, z: -0.261}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 125
+  - localPosition: {x: -2.968, y: 0.125, z: -0.435}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 126
+  - localPosition: {x: -2.938, y: 0.125, z: -0.607}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 127
+  - localPosition: {x: -2.898, y: 0.125, z: -0.776}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 128
+  - localPosition: {x: -2.848, y: 0.125, z: -0.944}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 129
+  - localPosition: {x: -2.788, y: 0.125, z: -1.108}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 130
+  - localPosition: {x: -2.719, y: 0.125, z: -1.268}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 131
+  - localPosition: {x: -2.641, y: 0.125, z: -1.424}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 132
+  - localPosition: {x: -2.553, y: 0.125, z: -1.575}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 133
+  - localPosition: {x: -1.575, y: 0.125, z: -2.553}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 134
+  - localPosition: {x: -1.424, y: 0.125, z: -2.641}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 135
+  - localPosition: {x: -1.268, y: 0.125, z: -2.719}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 136
+  - localPosition: {x: -1.108, y: 0.125, z: -2.788}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 137
+  - localPosition: {x: -0.944, y: 0.125, z: -2.848}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 138
+  - localPosition: {x: -0.776, y: 0.125, z: -2.898}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 139
+  - localPosition: {x: -0.607, y: 0.125, z: -2.938}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 140
+  - localPosition: {x: -0.435, y: 0.125, z: -2.968}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 141
+  - localPosition: {x: -0.261, y: 0.125, z: -2.989}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 142
+  - localPosition: {x: -0.087, y: 0.125, z: -2.999}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 143
+  - localPosition: {x: 0.087, y: 0.125, z: -2.999}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 144
+  - localPosition: {x: 0.261, y: 0.125, z: -2.989}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 145
+  - localPosition: {x: 0.435, y: 0.125, z: -2.968}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 146
+  - localPosition: {x: 0.607, y: 0.125, z: -2.938}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 147
+  - localPosition: {x: 0.776, y: 0.125, z: -2.898}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 148
+  - localPosition: {x: 0.944, y: 0.125, z: -2.848}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 149
+  - localPosition: {x: 1.108, y: 0.125, z: -2.788}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 150
+  - localPosition: {x: 1.268, y: 0.125, z: -2.719}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 151
+  - localPosition: {x: 1.424, y: 0.125, z: -2.641}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 152
+  - localPosition: {x: 1.575, y: 0.125, z: -2.553}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 153
+  - localPosition: {x: 2.553, y: 0.125, z: -1.575}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 154
+  - localPosition: {x: 2.641, y: 0.125, z: -1.424}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 155
+  - localPosition: {x: 2.719, y: 0.125, z: -1.268}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 156
+  - localPosition: {x: 2.788, y: 0.125, z: -1.108}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 157
+  - localPosition: {x: 2.848, y: 0.125, z: -0.944}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 158
+  - localPosition: {x: 2.898, y: 0.125, z: -0.776}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 159
+  - localPosition: {x: 2.938, y: 0.125, z: -0.607}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 160
+  - localPosition: {x: 2.968, y: 0.125, z: -0.435}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 161
+  - localPosition: {x: 2.989, y: 0.125, z: -0.261}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 162
+  - localPosition: {x: 2.999, y: 0.125, z: -0.087}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 163
+  - localPosition: {x: 2.87, y: -0, z: 0.167}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 164
+  - localPosition: {x: 2.856, y: -0, z: 0.334}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 165
+  - localPosition: {x: 2.831, y: -0, z: 0.499}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 166
+  - localPosition: {x: 2.798, y: -0, z: 0.663}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 167
+  - localPosition: {x: 2.754, y: -0, z: 0.825}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 168
+  - localPosition: {x: 2.702, y: -0, z: 0.983}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 169
+  - localPosition: {x: 2.64, y: -0, z: 1.139}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 170
+  - localPosition: {x: 2.569, y: -0, z: 1.29}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 171
+  - localPosition: {x: 2.49, y: -0, z: 1.438}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 172
+  - localPosition: {x: 2.402, y: -0, z: 1.58}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 173
+  - localPosition: {x: 1.58, y: -0, z: 2.402}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 174
+  - localPosition: {x: 1.437, y: -0, z: 2.49}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 175
+  - localPosition: {x: 1.29, y: -0, z: 2.569}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 176
+  - localPosition: {x: 1.139, y: -0, z: 2.64}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 177
+  - localPosition: {x: 0.983, y: -0, z: 2.702}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 178
+  - localPosition: {x: 0.825, y: -0, z: 2.754}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 179
+  - localPosition: {x: 0.663, y: -0, z: 2.798}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 180
+  - localPosition: {x: 0.499, y: -0, z: 2.831}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 181
+  - localPosition: {x: 0.334, y: -0, z: 2.856}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 182
+  - localPosition: {x: 0.167, y: -0, z: 2.87}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 183
+  - localPosition: {x: -0, y: -0, z: 2.875}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 184
+  - localPosition: {x: -0.167, y: -0, z: 2.87}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 185
+  - localPosition: {x: -0.334, y: -0, z: 2.856}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 186
+  - localPosition: {x: -0.499, y: -0, z: 2.831}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 187
+  - localPosition: {x: -0.663, y: -0, z: 2.798}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 188
+  - localPosition: {x: -0.825, y: -0, z: 2.754}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 189
+  - localPosition: {x: -0.983, y: -0, z: 2.702}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 190
+  - localPosition: {x: -1.139, y: -0, z: 2.64}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 191
+  - localPosition: {x: -1.29, y: -0, z: 2.569}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 192
+  - localPosition: {x: -1.438, y: -0, z: 2.49}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 193
+  - localPosition: {x: -1.58, y: -0, z: 2.402}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 194
+  - localPosition: {x: -2.402, y: -0, z: 1.58}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 195
+  - localPosition: {x: -2.49, y: -0, z: 1.438}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 196
+  - localPosition: {x: -2.569, y: -0, z: 1.29}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 197
+  - localPosition: {x: -2.64, y: -0, z: 1.139}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 198
+  - localPosition: {x: -2.702, y: -0, z: 0.983}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 199
+  - localPosition: {x: -2.754, y: -0, z: 0.825}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 200
+  - localPosition: {x: -2.798, y: -0, z: 0.663}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 201
+  - localPosition: {x: -2.831, y: -0, z: 0.499}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 202
+  - localPosition: {x: -2.856, y: -0, z: 0.334}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 203
+  - localPosition: {x: -2.87, y: -0, z: 0.167}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 204
+  - localPosition: {x: -2.875, y: -0, z: -0}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 205
+  - localPosition: {x: -2.87, y: -0, z: -0.167}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 206
+  - localPosition: {x: -2.856, y: -0, z: -0.334}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 207
+  - localPosition: {x: -2.831, y: -0, z: -0.499}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 208
+  - localPosition: {x: -2.798, y: -0, z: -0.663}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 209
+  - localPosition: {x: -2.754, y: -0, z: -0.825}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 210
+  - localPosition: {x: -2.702, y: -0, z: -0.983}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 211
+  - localPosition: {x: -2.64, y: -0, z: -1.139}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 212
+  - localPosition: {x: -2.569, y: -0, z: -1.29}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 213
+  - localPosition: {x: -2.49, y: -0, z: -1.438}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 214
+  - localPosition: {x: -2.402, y: -0, z: -1.58}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 215
+  - localPosition: {x: -1.58, y: -0, z: -2.402}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 216
+  - localPosition: {x: -1.437, y: -0, z: -2.49}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 217
+  - localPosition: {x: -1.29, y: -0, z: -2.569}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 218
+  - localPosition: {x: -1.139, y: -0, z: -2.64}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 219
+  - localPosition: {x: -0.983, y: -0, z: -2.702}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 220
+  - localPosition: {x: -0.825, y: -0, z: -2.754}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 221
+  - localPosition: {x: -0.663, y: -0, z: -2.798}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 222
+  - localPosition: {x: -0.499, y: -0, z: -2.831}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 223
+  - localPosition: {x: -0.334, y: -0, z: -2.856}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 224
+  - localPosition: {x: -0.167, y: -0, z: -2.87}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 225
+  - localPosition: {x: 0, y: -0, z: -2.875}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 226
+  - localPosition: {x: 0.167, y: -0, z: -2.87}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 227
+  - localPosition: {x: 0.334, y: -0, z: -2.856}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 228
+  - localPosition: {x: 0.499, y: -0, z: -2.831}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 229
+  - localPosition: {x: 0.663, y: -0, z: -2.798}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 230
+  - localPosition: {x: 0.825, y: -0, z: -2.754}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 231
+  - localPosition: {x: 0.983, y: -0, z: -2.702}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 232
+  - localPosition: {x: 1.139, y: -0, z: -2.64}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 233
+  - localPosition: {x: 1.29, y: -0, z: -2.569}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 234
+  - localPosition: {x: 1.437, y: -0, z: -2.49}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 235
+  - localPosition: {x: 1.58, y: -0, z: -2.402}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 236
+  - localPosition: {x: 2.402, y: -0, z: -1.58}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 237
+  - localPosition: {x: 2.49, y: -0, z: -1.437}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 238
+  - localPosition: {x: 2.569, y: -0, z: -1.29}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 239
+  - localPosition: {x: 2.64, y: -0, z: -1.139}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 240
+  - localPosition: {x: 2.702, y: -0, z: -0.983}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 241
+  - localPosition: {x: 2.754, y: -0, z: -0.825}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 242
+  - localPosition: {x: 2.798, y: -0, z: -0.663}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 243
+  - localPosition: {x: 2.831, y: -0, z: -0.499}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 244
+  - localPosition: {x: 2.856, y: -0, z: -0.334}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 245
+  - localPosition: {x: 2.87, y: -0, z: -0.167}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 246
+  - localPosition: {x: 2.875, y: -0, z: 0}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 247
+  - localPosition: {x: 2.989, y: -0.125, z: 0.261}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 248
+  - localPosition: {x: 2.968, y: -0.125, z: 0.435}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 249
+  - localPosition: {x: 2.938, y: -0.125, z: 0.607}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 250
+  - localPosition: {x: 2.898, y: -0.125, z: 0.776}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 251
+  - localPosition: {x: 2.848, y: -0.125, z: 0.944}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 252
+  - localPosition: {x: 2.788, y: -0.125, z: 1.108}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 253
+  - localPosition: {x: 2.719, y: -0.125, z: 1.268}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 254
+  - localPosition: {x: 2.641, y: -0.125, z: 1.424}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 255
+  - localPosition: {x: 2.553, y: -0.125, z: 1.575}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 256
+  - localPosition: {x: 1.575, y: -0.125, z: 2.553}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 257
+  - localPosition: {x: 1.424, y: -0.125, z: 2.641}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 258
+  - localPosition: {x: 1.268, y: -0.125, z: 2.719}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 259
+  - localPosition: {x: 1.108, y: -0.125, z: 2.788}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 260
+  - localPosition: {x: 0.944, y: -0.125, z: 2.848}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 261
+  - localPosition: {x: 0.776, y: -0.125, z: 2.898}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 262
+  - localPosition: {x: 0.607, y: -0.125, z: 2.938}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 263
+  - localPosition: {x: 0.435, y: -0.125, z: 2.968}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 264
+  - localPosition: {x: 0.261, y: -0.125, z: 2.989}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 265
+  - localPosition: {x: 0.087, y: -0.125, z: 2.999}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 266
+  - localPosition: {x: -0.087, y: -0.125, z: 2.999}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 267
+  - localPosition: {x: -0.261, y: -0.125, z: 2.989}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 268
+  - localPosition: {x: -0.435, y: -0.125, z: 2.968}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 269
+  - localPosition: {x: -0.607, y: -0.125, z: 2.938}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 270
+  - localPosition: {x: -0.776, y: -0.125, z: 2.898}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 271
+  - localPosition: {x: -0.944, y: -0.125, z: 2.848}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 272
+  - localPosition: {x: -1.108, y: -0.125, z: 2.788}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 273
+  - localPosition: {x: -1.268, y: -0.125, z: 2.719}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 274
+  - localPosition: {x: -1.424, y: -0.125, z: 2.641}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 275
+  - localPosition: {x: -1.575, y: -0.125, z: 2.553}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 276
+  - localPosition: {x: -2.553, y: -0.125, z: 1.575}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 277
+  - localPosition: {x: -2.641, y: -0.125, z: 1.424}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 278
+  - localPosition: {x: -2.719, y: -0.125, z: 1.268}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 279
+  - localPosition: {x: -2.788, y: -0.125, z: 1.108}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 280
+  - localPosition: {x: -2.848, y: -0.125, z: 0.944}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 281
+  - localPosition: {x: -2.898, y: -0.125, z: 0.776}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 282
+  - localPosition: {x: -2.938, y: -0.125, z: 0.607}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 283
+  - localPosition: {x: -2.968, y: -0.125, z: 0.435}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 284
+  - localPosition: {x: -2.989, y: -0.125, z: 0.261}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 285
+  - localPosition: {x: -2.999, y: -0.125, z: 0.087}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 286
+  - localPosition: {x: -2.999, y: -0.125, z: -0.087}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 287
+  - localPosition: {x: -2.989, y: -0.125, z: -0.261}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 288
+  - localPosition: {x: -2.968, y: -0.125, z: -0.435}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 289
+  - localPosition: {x: -2.938, y: -0.125, z: -0.607}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 290
+  - localPosition: {x: -2.898, y: -0.125, z: -0.776}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 291
+  - localPosition: {x: -2.848, y: -0.125, z: -0.944}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 292
+  - localPosition: {x: -2.788, y: -0.125, z: -1.108}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 293
+  - localPosition: {x: -2.719, y: -0.125, z: -1.268}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 294
+  - localPosition: {x: -2.641, y: -0.125, z: -1.424}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 295
+  - localPosition: {x: -2.553, y: -0.125, z: -1.575}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 296
+  - localPosition: {x: -1.575, y: -0.125, z: -2.553}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 297
+  - localPosition: {x: -1.424, y: -0.125, z: -2.641}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 298
+  - localPosition: {x: -1.268, y: -0.125, z: -2.719}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 299
+  - localPosition: {x: -1.108, y: -0.125, z: -2.788}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 300
+  - localPosition: {x: -0.944, y: -0.125, z: -2.848}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 301
+  - localPosition: {x: -0.776, y: -0.125, z: -2.898}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 302
+  - localPosition: {x: -0.607, y: -0.125, z: -2.938}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 303
+  - localPosition: {x: -0.435, y: -0.125, z: -2.968}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 304
+  - localPosition: {x: -0.261, y: -0.125, z: -2.989}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 305
+  - localPosition: {x: -0.087, y: -0.125, z: -2.999}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 306
+  - localPosition: {x: 0.087, y: -0.125, z: -2.999}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 307
+  - localPosition: {x: 0.261, y: -0.125, z: -2.989}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 308
+  - localPosition: {x: 0.435, y: -0.125, z: -2.968}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 309
+  - localPosition: {x: 0.607, y: -0.125, z: -2.938}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 310
+  - localPosition: {x: 0.776, y: -0.125, z: -2.898}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 311
+  - localPosition: {x: 0.944, y: -0.125, z: -2.848}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 312
+  - localPosition: {x: 1.108, y: -0.125, z: -2.788}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 313
+  - localPosition: {x: 1.268, y: -0.125, z: -2.719}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 314
+  - localPosition: {x: 1.424, y: -0.125, z: -2.641}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 315
+  - localPosition: {x: 1.575, y: -0.125, z: -2.553}
+    hexColor: '#5AD105'
+    gradientPresetIndex: 3
+    shellIndex: 0
+    patchId: 316
+  - localPosition: {x: 2.553, y: -0.125, z: -1.575}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 317
+  - localPosition: {x: 2.641, y: -0.125, z: -1.424}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 318
+  - localPosition: {x: 2.719, y: -0.125, z: -1.268}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 319
+  - localPosition: {x: 2.788, y: -0.125, z: -1.108}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 320
+  - localPosition: {x: 2.848, y: -0.125, z: -0.944}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 321
+  - localPosition: {x: 2.898, y: -0.125, z: -0.776}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 322
+  - localPosition: {x: 2.938, y: -0.125, z: -0.607}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 323
+  - localPosition: {x: 2.968, y: -0.125, z: -0.435}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 324
+  - localPosition: {x: 2.989, y: -0.125, z: -0.261}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 325
+  - localPosition: {x: 2.999, y: -0.125, z: -0.087}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 326
+  - localPosition: {x: 2.999, y: -0.125, z: 0.087}
+    hexColor: '#AA2DDC'
+    gradientPresetIndex: 5
+    shellIndex: 0
+    patchId: 327

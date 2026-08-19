@@ -4,13 +4,14 @@ using System.IO;
 using System.Linq;
 using UnityEditor;
 using UnityEngine;
+using PearlGem.GradientDemo;
 
 namespace PearlGem.MapBaker
 {
     public sealed class VoxelSdfPearlLevelBakerWindow : EditorWindow
     {
         private enum FillMode { SurfaceBand, SolidFill }
-        private enum ColorMode { HeightBands, DiagonalBands, ShellDepth }
+        private enum ColorMode { HeightBands, DiagonalBands, ShellDepth, RandomRegions }
 
         private GameObject sourceModel;
         private string levelName = "Voxel SDF Level";
@@ -21,9 +22,13 @@ namespace PearlGem.MapBaker
         private int maxPearls = 5000;
         private FillMode fillMode = FillMode.SurfaceBand;
         private ColorMode colorMode = ColorMode.DiagonalBands;
+        private int colorThickness = 1;
+        private int randomRegionCount = 8, minimumPearlsPerRegion = 100, regionRandomSeed = 12345;
         private bool requireInsideForSurface = false;
         private string[] palette = { "#45E8B8", "#4A2AC7", "#F4D44D", "#F04491" };
         private int paletteColorCount = 3;
+        private GradientPearlPalette gradientPalette;
+        [SerializeField] private GradientPresetSelection gradientSelection = new GradientPresetSelection();
         private PreviewStats lastStats;
 
         [MenuItem("Tools/Pearl Gem/Map Baker Export/Voxel SDF Mesh Baker")]
@@ -50,16 +55,13 @@ namespace PearlGem.MapBaker
             surfaceBand = Mathf.Max(0.01f, EditorGUILayout.FloatField("Surface Band", surfaceBand));
             requireInsideForSurface = EditorGUILayout.Toggle("Surface Requires Inside", requireInsideForSurface);
             colorMode = (ColorMode)EditorGUILayout.EnumPopup("Color Mode", colorMode);
+            colorThickness = Mathf.Max(1, EditorGUILayout.IntField("Color Thickness", colorThickness));
+            DrawRandomRegionSettings();
             maxPearls = EditorGUILayout.IntSlider("Max Pearls", maxPearls, 100, 30000);
 
             EditorGUILayout.Space();
             EditorGUILayout.LabelField("Palette", EditorStyles.boldLabel);
-            paletteColorCount = EditorGUILayout.IntSlider("Color Count", paletteColorCount, 1, 8);
-            EnsurePaletteSize();
-            for (int i = 0; i < paletteColorCount; i++)
-            {
-                palette[i] = EditorGUILayout.TextField("Color " + (i + 1), palette[i]);
-            }
+            gradientPalette = GradientBakerPaletteUtility.DrawPaletteField(gradientPalette, gradientSelection);
 
             EditorGUILayout.Space();
             using (new EditorGUI.DisabledScope(sourceModel == null))
@@ -91,6 +93,8 @@ namespace PearlGem.MapBaker
                 sourceModel = AssetDatabase.LoadAssetAtPath<GameObject>(sourcePath);
                 List<Triangle> triangles = ReadTriangles(sourceModel, out Bounds bounds);
                 List<BallLayoutEntry> layout = BuildLayout(triangles, bounds, out int candidateCount);
+                ApplyRandomRegions(layout);
+                GradientBakerPaletteUtility.ApplyPresetIndices(layout, gradientPalette, gradientSelection);
                 BakedPearlLevel asset = SaveAsset(layout, bounds);
                 AssignToOpenSceneMap(asset);
                 lastStats = CalculateStats(layout, candidateCount);
@@ -102,6 +106,19 @@ namespace PearlGem.MapBaker
                 Debug.LogException(exception);
                 EditorUtility.DisplayDialog("Bake failed", exception.Message, "OK");
             }
+        }
+
+        private void DrawRandomRegionSettings()
+        {
+            if (colorMode != ColorMode.RandomRegions) return;
+            randomRegionCount = EditorGUILayout.IntSlider("Random Region Count", randomRegionCount, 1, 64);
+            minimumPearlsPerRegion = Mathf.Max(100, EditorGUILayout.IntField("Minimum Pearls Per Region", minimumPearlsPerRegion));
+            regionRandomSeed = EditorGUILayout.IntField("Region Random Seed", regionRandomSeed);
+        }
+
+        private void ApplyRandomRegions(List<BallLayoutEntry> layout)
+        {
+            if (colorMode == ColorMode.RandomRegions) PearlRandomRegionColorizer.Apply(layout, GetActivePalette(), randomRegionCount, minimumPearlsPerRegion, regionRandomSeed);
         }
 
         private List<BallLayoutEntry> BuildLayout(List<Triangle> sourceTriangles, Bounds sourceBounds, out int candidateCount)
@@ -402,9 +419,9 @@ namespace PearlGem.MapBaker
         private string PickColor(string[] activePalette, LatticePoint point)
         {
             if (activePalette.Length == 0) return "#FFFFFF";
-            if (colorMode == ColorMode.HeightBands) return activePalette[Mathf.Abs(point.row) % activePalette.Length];
-            if (colorMode == ColorMode.ShellDepth) return activePalette[Mathf.RoundToInt(point.distance / Mathf.Max(0.001f, surfaceBand)) % activePalette.Length];
-            return activePalette[Mathf.Abs(point.row - point.shell) % activePalette.Length];
+            if (colorMode == ColorMode.HeightBands) return activePalette[Mathf.Abs(point.row) / colorThickness % activePalette.Length];
+            if (colorMode == ColorMode.ShellDepth) return activePalette[Mathf.RoundToInt(point.distance / Mathf.Max(0.001f, surfaceBand)) / colorThickness % activePalette.Length];
+            return activePalette[Mathf.Abs(point.row - point.shell) / colorThickness % activePalette.Length];
         }
 
         private PreviewStats CalculateStats(List<BallLayoutEntry> layout, int candidateCount)
@@ -441,6 +458,8 @@ namespace PearlGem.MapBaker
             }
 
             EnsurePaletteSize();
+            GradientBakerPaletteUtility.Validate(gradientPalette, gradientSelection);
+            GradientBakerPaletteUtility.SyncLegacyPalette(gradientPalette, gradientSelection, ref palette, ref paletteColorCount);
             for (int i = 0; i < paletteColorCount; i++)
             {
                 if (!ColorUtility.TryParseHtmlString(palette[i], out _))
@@ -467,6 +486,7 @@ namespace PearlGem.MapBaker
 
         private string[] GetActivePalette()
         {
+            if (gradientPalette != null) return GradientBakerPaletteUtility.GetMarkerColors(gradientPalette, gradientSelection);
             EnsurePaletteSize();
             return palette.Take(paletteColorCount).Select(BallColorUtilities.NormalizeHex).ToArray();
         }
